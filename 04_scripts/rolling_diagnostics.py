@@ -63,7 +63,7 @@ res['strata_events']={f'{a}-{b}':int(c) for (a,b),c in cnt.items()}
 t=pd.read_csv(R+'02_data/processed/transitions_rolling_lfo.csv',dtype={'fips':str})
 e=w[w.up==1][['fips','year','disease']].merge(t,left_on=['fips','year','disease'],right_on=['fips','forecast_origin','disease'],how='left')
 res['margins']=e[['fips','year_x','disease','p_rising_local','p_rising_local_previous']].round(3).to_dict('records')
-json.dump(res,open('rob.json','w'),default=float,indent=1)
+json.dump(res,open(R+'05_results/tables_rolling/rob.json','w'),default=float,indent=1)
 print(json.dumps({k:res[k] for k in ('v2','v3')},default=float,indent=1))
 print('LOEO',[(a,b,c,round(d,3),round(e,3)) for a,b,c,d,e in loo])
 print('LCCO',[(a,round(b,3)) for a,b in lcc])
