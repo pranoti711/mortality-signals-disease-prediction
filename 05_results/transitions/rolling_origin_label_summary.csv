@@ -1,0 +1,65 @@
+forecast_origin,year,disease,group,county_rows,events,event_share
+2017,2018,Campylobacteriosis,comparison,58,0,0
+2017,2018,Chlamydia,review_sti,58,3,0.05172413793103448
+2017,2018,Coccidioidomycosis,environment,58,0,0
+2017,2018,Cryptosporidiosis,comparison,58,0,0
+2017,2018,Early Syphilis,ambiguous,58,1,0.017241379310344827
+2017,2018,Giardiasis,comparison,58,0,0
+2017,2018,Gonorrhea,review_sti,58,1,0.017241379310344827
+2017,2018,Legionellosis,environment,58,0,0
+2017,2018,Listeriosis,comparison,58,0,0
+2017,2018,Lyme Disease,environment,58,0,0
+2017,2018,Malaria,review_travel,58,0,0
+2017,2018,Salmonellosis,comparison,58,0,0
+2017,2018,Shiga toxin-producing E. coli (STEC) without HUS,comparison,58,0,0
+2017,2018,Shigellosis,comparison,58,0,0
+2017,2018,Vibrio Infection (non-Cholera),environment,58,0,0
+2017,2018,Yersiniosis,comparison,58,0,0
+2018,2019,Campylobacteriosis,comparison,58,0,0
+2018,2019,Chlamydia,review_sti,58,0,0
+2018,2019,Coccidioidomycosis,environment,58,0,0
+2018,2019,Cryptosporidiosis,comparison,58,0,0
+2018,2019,Early Syphilis,ambiguous,58,1,0.017241379310344827
+2018,2019,Giardiasis,comparison,58,0,0
+2018,2019,Gonorrhea,review_sti,58,1,0.017241379310344827
+2018,2019,Legionellosis,environment,58,0,0
+2018,2019,Listeriosis,comparison,58,0,0
+2018,2019,Lyme Disease,environment,58,0,0
+2018,2019,Malaria,review_travel,58,0,0
+2018,2019,Salmonellosis,comparison,58,0,0
+2018,2019,Shiga toxin-producing E. coli (STEC) without HUS,comparison,58,0,0
+2018,2019,Shigellosis,comparison,58,0,0
+2018,2019,Vibrio Infection (non-Cholera),environment,58,0,0
+2018,2019,Yersiniosis,comparison,58,0,0
+2019,2020,Campylobacteriosis,comparison,58,0,0
+2019,2020,Chlamydia,review_sti,58,1,0.017241379310344827
+2019,2020,Coccidioidomycosis,environment,58,0,0
+2019,2020,Cryptosporidiosis,comparison,58,0,0
+2019,2020,Early Syphilis,ambiguous,58,2,0.034482758620689655
+2019,2020,Giardiasis,comparison,58,0,0
+2019,2020,Gonorrhea,review_sti,58,2,0.034482758620689655
+2019,2020,Legionellosis,environment,58,0,0
+2019,2020,Listeriosis,comparison,58,0,0
+2019,2020,Lyme Disease,environment,58,0,0
+2019,2020,Malaria,review_travel,58,0,0
+2019,2020,Salmonellosis,comparison,58,0,0
+2019,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,58,0,0
+2019,2020,Shigellosis,comparison,58,0,0
+2019,2020,Vibrio Infection (non-Cholera),environment,58,0,0
+2019,2020,Yersiniosis,comparison,58,0,0
+2020,2021,Campylobacteriosis,comparison,58,0,0
+2020,2021,Chlamydia,review_sti,58,2,0.034482758620689655
+2020,2021,Coccidioidomycosis,environment,58,0,0
+2020,2021,Cryptosporidiosis,comparison,58,0,0
+2020,2021,Early Syphilis,ambiguous,58,2,0.034482758620689655
+2020,2021,Giardiasis,comparison,58,0,0
+2020,2021,Gonorrhea,review_sti,58,1,0.017241379310344827
+2020,2021,Legionellosis,environment,58,0,0
+2020,2021,Listeriosis,comparison,58,0,0
+2020,2021,Lyme Disease,environment,58,0,0
+2020,2021,Malaria,review_travel,58,0,0
+2020,2021,Salmonellosis,comparison,58,0,0
+2020,2021,Shiga toxin-producing E. coli (STEC) without HUS,comparison,58,0,0
+2020,2021,Shigellosis,comparison,58,0,0
+2020,2021,Vibrio Infection (non-Cholera),environment,58,0,0
+2020,2021,Yersiniosis,comparison,58,0,0

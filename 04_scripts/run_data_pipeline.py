@@ -1,11 +1,11 @@
-"""Run implemented data and analysis scripts in dependency order.
+"""Run the data-build and transition steps in dependency order.
 
 Run from the project folder:
     python 04_scripts/run_data_pipeline.py
 
-The runner validates raw inputs first, then builds analysis products and runs
-the implemented simulation and transition analysis. It reports unfinished
-analysis scripts instead of treating empty placeholders as successful runs.
+This runner covers the data build (00-04) and the transition fit (05_transitions.R).
+The model table, the models and the checks (05b onward) are run with run_from_07.py and
+the stage recipes in 00_docs/12_run_order.md; they are listed at the end of this run.
 """
 import shutil
 import subprocess
@@ -25,13 +25,10 @@ PYTHON_STEPS = [
     ("04_simulation.py", []),
 ]
 
-UNIMPLEMENTED_STEPS = [
-    ("06_models_ABCD.R", "placeholder; modeling method and implementation are not present"),
-    ("07_leadtime.R", "placeholder; lead-time analysis is not implemented"),
-    ("08_validation.R", "placeholder; validation analysis is not implemented"),
-    ("09_early_warning.py", "stub; early-warning analysis is not implemented"),
-    ("10_spatial_checks.R", "placeholder; spatial checks are not implemented"),
-    ("11_placebos_surrogates.py", "stub; placebo/surrogate analysis is not implemented"),
+FOLLOW_ON = [
+    "python 04_scripts/05b_build_model_table.py   (builds the model table; options in 00_docs/12_run_order.md)",
+    "python run_from_07.py --from 6              (models, lead time, validation, spatial checks, placebos, tables)",
+    "python run_from_07.py --dry-run             (shows the steps without running them)",
 ]
 
 statuses = []
@@ -116,13 +113,7 @@ def run_transition_analysis():
 for script, args in PYTHON_STEPS:
     run_python_step(script, args)
 
-transition_completed = run_transition_analysis()
-
-for script, reason in UNIMPLEMENTED_STEPS:
-    if script in {"06_models_ABCD.R", "07_leadtime.R", "08_validation.R"} and not transition_completed:
-        reason = "not run because the prerequisite transition analysis did not complete; " + reason
-    print(f"NOT IMPLEMENTED: {script} ({reason})")
-    statuses.append((script, "NOT IMPLEMENTED"))
+run_transition_analysis()
 
 print("\nPipeline execution summary")
 print("-" * 70)
@@ -131,10 +122,9 @@ for script, status in statuses:
 
 incomplete = [status for _, status in statuses if status != "COMPLETED"]
 if incomplete:
-    print(
-        "\nPipeline is incomplete. Raw-data/build outputs and the simulation may "
-        "be available, but the blocked or unimplemented analyses did not run."
-    )
+    print("\nPipeline is incomplete: a step was blocked or failed (see above).")
     raise SystemExit(1)
 
-print("\nAll configured pipeline steps completed.")
+print("\nData build and transition fit completed. Next steps:")
+for line in FOLLOW_ON:
+    print("  " + line)

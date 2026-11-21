@@ -100,7 +100,7 @@ git add -A
 git add -f 05_results/figures_report
 git commit -m "Advanced layer results"
 ```
-Outputs: `00_docs/20_advanced_results.md`, `21_supplementary_results.md`, `23_environment.md`, `manifest.csv`,
+Outputs: `00_docs/20_advanced_results.md`, `21_supplementary_results.md`, `19_environment.md`, `manifest.csv`,
 `05_results/figures_report/`, `05_results/tables/adv_*.csv`, `05_results_addons/`. The specification curve also reads
 `05_results_stage2`, `05_results_stage3` and `05_results_origoutcome_run` if those folders exist.
 

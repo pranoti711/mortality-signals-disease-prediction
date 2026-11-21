@@ -1,5 +1,5 @@
 """
-Unit tests for the leakage rules and the AUC helper. Run from the project3 folder:  python -m pytest tests -q
+Unit tests for the leakage rules and the AUC helper. Run from the project3 folder:  python -m pytest 04_scripts -q
 Tests that need the real tables are skipped when those files are absent.
 """
 import importlib.util

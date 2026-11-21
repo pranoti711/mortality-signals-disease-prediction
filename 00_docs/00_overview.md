@@ -32,4 +32,4 @@ Low power (81 events); annual county data and 2% event rate; transition labels u
 for lack of county-level data; stages 2-3 and the advanced layer are exploratory/robustness, run on the same test years.
 
 ## Reproduce
-See `12_run_order.md` (pipeline) and `tools/run_advanced.ps1` (advanced layer, runs the tests first). Reporting map and risk-of-bias self-assessment: `22_tripod_probast.md`. Environment: `23_environment.md`.
+See `12_run_order.md` (pipeline) and `tools/run_advanced.ps1` (advanced layer, runs the tests first). Reporting map and risk-of-bias self-assessment: `20_tripod_probast.md`. Environment: `19_environment.md`.

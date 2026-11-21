@@ -5,9 +5,7 @@ $dest = "archive/cleanup_2026-11-05"
 New-Item -ItemType Directory -Force -Path $dest | Out-Null
 $items = @(
   "text",
-  ".tmp_raw_check.txt",
-  "04_scripts/01c_build_analysis_panel.py",
-  "04_scripts/00_check_raw_data.py"
+  ".tmp_raw_check.txt"
 )
 foreach ($i in $items) {
   if (Test-Path -LiteralPath $i) {
