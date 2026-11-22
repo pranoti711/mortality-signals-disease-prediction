@@ -1,0 +1,929 @@
+fips,year,forecast_origin,disease,group,p_rising_local,p_rising_local_previous,above_local,above_local_previous,upcross_local_0.80
+06001,2021,2020,Campylobacteriosis,comparison,0.077,0.022,0,0,0
+06003,2021,2020,Campylobacteriosis,comparison,0.326,0.311,0,0,0
+06005,2021,2020,Campylobacteriosis,comparison,0.21,0.174,0,0,0
+06007,2021,2020,Campylobacteriosis,comparison,0.835,0.936,1,1,0
+06009,2021,2020,Campylobacteriosis,comparison,0.023,0.011,0,0,0
+06011,2021,2020,Campylobacteriosis,comparison,0.25,0.236,0,0,0
+06013,2021,2020,Campylobacteriosis,comparison,0.145,0.108,0,0,0
+06015,2021,2020,Campylobacteriosis,comparison,0.85,0.898,1,1,0
+06017,2021,2020,Campylobacteriosis,comparison,0.354,0.38,0,0,0
+06019,2021,2020,Campylobacteriosis,comparison,0.416,0.378,0,0,0
+06021,2021,2020,Campylobacteriosis,comparison,0.795,0.794,0,0,0
+06023,2021,2020,Campylobacteriosis,comparison,0.391,0.403,0,0,0
+06025,2021,2020,Campylobacteriosis,comparison,1,1,1,1,0
+06027,2021,2020,Campylobacteriosis,comparison,0.988,0.992,1,1,0
+06029,2021,2020,Campylobacteriosis,comparison,0.579,0.559,0,0,0
+06031,2021,2020,Campylobacteriosis,comparison,0.649,0.669,0,0,0
+06033,2021,2020,Campylobacteriosis,comparison,0.92,0.945,1,1,0
+06035,2021,2020,Campylobacteriosis,comparison,0.623,0.68,0,0,0
+06037,2021,2020,Campylobacteriosis,comparison,0.808,0.838,1,1,0
+06039,2021,2020,Campylobacteriosis,comparison,0.919,0.924,1,1,0
+06041,2021,2020,Campylobacteriosis,comparison,0.033,0.005,0,0,0
+06043,2021,2020,Campylobacteriosis,comparison,0.667,0.708,0,0,0
+06045,2021,2020,Campylobacteriosis,comparison,0.942,0.974,1,1,0
+06047,2021,2020,Campylobacteriosis,comparison,0.327,0.36,0,0,0
+06049,2021,2020,Campylobacteriosis,comparison,0.895,0.921,1,1,0
+06051,2021,2020,Campylobacteriosis,comparison,0.478,0.518,0,0,0
+06053,2021,2020,Campylobacteriosis,comparison,0.809,0.863,1,1,0
+06055,2021,2020,Campylobacteriosis,comparison,0.174,0.168,0,0,0
+06057,2021,2020,Campylobacteriosis,comparison,0.987,0.985,1,1,0
+06059,2021,2020,Campylobacteriosis,comparison,0.552,0.53,0,0,0
+06061,2021,2020,Campylobacteriosis,comparison,0.363,0.387,0,0,0
+06063,2021,2020,Campylobacteriosis,comparison,0.658,0.658,0,0,0
+06065,2021,2020,Campylobacteriosis,comparison,0.981,0.968,1,1,0
+06067,2021,2020,Campylobacteriosis,comparison,0.321,0.323,0,0,0
+06069,2021,2020,Campylobacteriosis,comparison,0.709,0.853,0,1,0
+06071,2021,2020,Campylobacteriosis,comparison,0.582,0.541,0,0,0
+06073,2021,2020,Campylobacteriosis,comparison,0.865,0.887,1,1,0
+06075,2021,2020,Campylobacteriosis,comparison,0.045,0.014,0,0,0
+06077,2021,2020,Campylobacteriosis,comparison,0.052,0.041,0,0,0
+06079,2021,2020,Campylobacteriosis,comparison,0.211,0.127,0,0,0
+06081,2021,2020,Campylobacteriosis,comparison,0.162,0.088,0,0,0
+06083,2021,2020,Campylobacteriosis,comparison,0.885,0.884,1,1,0
+06085,2021,2020,Campylobacteriosis,comparison,0.065,0.02,0,0,0
+06087,2021,2020,Campylobacteriosis,comparison,0.199,0.134,0,0,0
+06089,2021,2020,Campylobacteriosis,comparison,0.902,0.932,1,1,0
+06091,2021,2020,Campylobacteriosis,comparison,0.484,0.478,0,0,0
+06093,2021,2020,Campylobacteriosis,comparison,0.017,0.005,0,0,0
+06095,2021,2020,Campylobacteriosis,comparison,0.069,0.058,0,0,0
+06097,2021,2020,Campylobacteriosis,comparison,0.54,0.667,0,0,0
+06099,2021,2020,Campylobacteriosis,comparison,0.03,0.031,0,0,0
+06101,2021,2020,Campylobacteriosis,comparison,0.241,0.212,0,0,0
+06103,2021,2020,Campylobacteriosis,comparison,0.329,0.347,0,0,0
+06105,2021,2020,Campylobacteriosis,comparison,0.252,0.227,0,0,0
+06107,2021,2020,Campylobacteriosis,comparison,0.272,0.167,0,0,0
+06109,2021,2020,Campylobacteriosis,comparison,0.703,0.697,0,0,0
+06111,2021,2020,Campylobacteriosis,comparison,0.323,0.323,0,0,0
+06113,2021,2020,Campylobacteriosis,comparison,0.192,0.141,0,0,0
+06115,2021,2020,Campylobacteriosis,comparison,0.693,0.712,0,0,0
+06001,2021,2020,Chlamydia,review_sti,0.531,0.498,0,0,0
+06003,2021,2020,Chlamydia,review_sti,0.625,0.673,0,0,0
+06005,2021,2020,Chlamydia,review_sti,0.48,0.416,0,0,0
+06007,2021,2020,Chlamydia,review_sti,0.822,0.947,1,1,0
+06009,2021,2020,Chlamydia,review_sti,0,0,0,0,0
+06011,2021,2020,Chlamydia,review_sti,0.817,0.863,1,1,0
+06013,2021,2020,Chlamydia,review_sti,0.673,0.65,0,0,0
+06015,2021,2020,Chlamydia,review_sti,0.601,0.658,0,0,0
+06017,2021,2020,Chlamydia,review_sti,0.331,0.297,0,0,0
+06019,2021,2020,Chlamydia,review_sti,0.879,0.836,1,1,0
+06021,2021,2020,Chlamydia,review_sti,0.021,0.011,0,0,0
+06023,2021,2020,Chlamydia,review_sti,0.03,0.023,0,0,0
+06025,2021,2020,Chlamydia,review_sti,0.644,0.557,0,0,0
+06027,2021,2020,Chlamydia,review_sti,0.626,0.714,0,0,0
+06029,2021,2020,Chlamydia,review_sti,0.798,0.729,0,0,0
+06031,2021,2020,Chlamydia,review_sti,0.979,0.995,1,1,0
+06033,2021,2020,Chlamydia,review_sti,0.624,0.647,0,0,0
+06035,2021,2020,Chlamydia,review_sti,0.007,0.003,0,0,0
+06037,2021,2020,Chlamydia,review_sti,0.8,0.812,1,1,0
+06039,2021,2020,Chlamydia,review_sti,0.947,0.916,1,1,0
+06041,2021,2020,Chlamydia,review_sti,0.145,0.088,0,0,0
+06043,2021,2020,Chlamydia,review_sti,0.512,0.476,0,0,0
+06045,2021,2020,Chlamydia,review_sti,0.919,0.976,1,1,0
+06047,2021,2020,Chlamydia,review_sti,0.293,0.606,0,0,0
+06049,2021,2020,Chlamydia,review_sti,0.985,0.992,1,1,0
+06051,2021,2020,Chlamydia,review_sti,0.938,0.949,1,1,0
+06053,2021,2020,Chlamydia,review_sti,0.976,0.989,1,1,0
+06055,2021,2020,Chlamydia,review_sti,0.75,0.792,0,0,0
+06057,2021,2020,Chlamydia,review_sti,0.479,0.497,0,0,0
+06059,2021,2020,Chlamydia,review_sti,0.716,0.686,0,0,0
+06061,2021,2020,Chlamydia,review_sti,0.336,0.439,0,0,0
+06063,2021,2020,Chlamydia,review_sti,0.077,0.035,0,0,0
+06065,2021,2020,Chlamydia,review_sti,0.998,1,1,1,0
+06067,2021,2020,Chlamydia,review_sti,0.127,0.066,0,0,0
+06069,2021,2020,Chlamydia,review_sti,0.022,0.004,0,0,0
+06071,2021,2020,Chlamydia,review_sti,0.947,0.935,1,1,0
+06073,2021,2020,Chlamydia,review_sti,0.631,0.751,0,0,0
+06075,2021,2020,Chlamydia,review_sti,0.093,0.01,0,0,0
+06077,2021,2020,Chlamydia,review_sti,0.938,0.967,1,1,0
+06079,2021,2020,Chlamydia,review_sti,0.626,0.74,0,0,0
+06081,2021,2020,Chlamydia,review_sti,0.521,0.32,0,0,0
+06083,2021,2020,Chlamydia,review_sti,0.001,0,0,0,0
+06085,2021,2020,Chlamydia,review_sti,0.041,0,0,0,0
+06087,2021,2020,Chlamydia,review_sti,0.287,0.146,0,0,0
+06089,2021,2020,Chlamydia,review_sti,0.639,0.827,0,1,0
+06091,2021,2020,Chlamydia,review_sti,0.227,0.193,0,0,0
+06093,2021,2020,Chlamydia,review_sti,0.824,0.946,1,1,0
+06095,2021,2020,Chlamydia,review_sti,0.73,0.714,0,0,0
+06097,2021,2020,Chlamydia,review_sti,0.487,0.174,0,0,0
+06099,2021,2020,Chlamydia,review_sti,0.643,0.859,0,1,0
+06101,2021,2020,Chlamydia,review_sti,0.029,0.007,0,0,0
+06103,2021,2020,Chlamydia,review_sti,0.871,0.915,1,1,0
+06105,2021,2020,Chlamydia,review_sti,0.102,0.087,0,0,0
+06107,2021,2020,Chlamydia,review_sti,0.985,0.999,1,1,0
+06109,2021,2020,Chlamydia,review_sti,0.345,0.388,0,0,0
+06111,2021,2020,Chlamydia,review_sti,0.991,1,1,1,0
+06113,2021,2020,Chlamydia,review_sti,0.559,0.624,0,0,0
+06115,2021,2020,Chlamydia,review_sti,0.918,0.945,1,1,0
+06001,2021,2020,Coccidioidomycosis,environment,0.608,0.625,0,0,0
+06003,2021,2020,Coccidioidomycosis,environment,0.373,0.367,0,0,0
+06005,2021,2020,Coccidioidomycosis,environment,0.551,0.595,0,0,0
+06007,2021,2020,Coccidioidomycosis,environment,0.951,0.962,1,1,0
+06009,2021,2020,Coccidioidomycosis,environment,0.699,0.736,0,0,0
+06011,2021,2020,Coccidioidomycosis,environment,0.365,0.385,0,0,0
+06013,2021,2020,Coccidioidomycosis,environment,0.744,0.791,0,0,0
+06015,2021,2020,Coccidioidomycosis,environment,0.543,0.547,0,0,0
+06017,2021,2020,Coccidioidomycosis,environment,0.531,0.535,0,0,0
+06019,2021,2020,Coccidioidomycosis,environment,0.048,0.026,0,0,0
+06021,2021,2020,Coccidioidomycosis,environment,0.868,0.896,1,1,0
+06023,2021,2020,Coccidioidomycosis,environment,0.644,0.67,0,0,0
+06025,2021,2020,Coccidioidomycosis,environment,0.017,0.013,0,0,0
+06027,2021,2020,Coccidioidomycosis,environment,0.83,0.851,1,1,0
+06029,2021,2020,Coccidioidomycosis,environment,0.309,0.249,0,0,0
+06031,2021,2020,Coccidioidomycosis,environment,0.065,0.045,0,0,0
+06033,2021,2020,Coccidioidomycosis,environment,0.496,0.512,0,0,0
+06035,2021,2020,Coccidioidomycosis,environment,0.071,0.056,0,0,0
+06037,2021,2020,Coccidioidomycosis,environment,0.679,0.699,0,0,0
+06039,2021,2020,Coccidioidomycosis,environment,0.019,0.004,0,0,0
+06041,2021,2020,Coccidioidomycosis,environment,0.558,0.572,0,0,0
+06043,2021,2020,Coccidioidomycosis,environment,0.678,0.706,0,0,0
+06045,2021,2020,Coccidioidomycosis,environment,0.622,0.625,0,0,0
+06047,2021,2020,Coccidioidomycosis,environment,0.046,0.029,0,0,0
+06049,2021,2020,Coccidioidomycosis,environment,0.372,0.362,0,0,0
+06051,2021,2020,Coccidioidomycosis,environment,0.67,0.671,0,0,0
+06053,2021,2020,Coccidioidomycosis,environment,0.211,0.194,0,0,0
+06055,2021,2020,Coccidioidomycosis,environment,0.696,0.695,0,0,0
+06057,2021,2020,Coccidioidomycosis,environment,0.509,0.532,0,0,0
+06059,2021,2020,Coccidioidomycosis,environment,0.603,0.577,0,0,0
+06061,2021,2020,Coccidioidomycosis,environment,0.749,0.767,0,0,0
+06063,2021,2020,Coccidioidomycosis,environment,0.199,0.177,0,0,0
+06065,2021,2020,Coccidioidomycosis,environment,0.999,1,1,1,0
+06067,2021,2020,Coccidioidomycosis,environment,0.828,0.885,1,1,0
+06069,2021,2020,Coccidioidomycosis,environment,0.885,0.887,1,1,0
+06071,2021,2020,Coccidioidomycosis,environment,0.984,0.996,1,1,0
+06073,2021,2020,Coccidioidomycosis,environment,0.905,0.938,1,1,0
+06075,2021,2020,Coccidioidomycosis,environment,0.768,0.771,0,0,0
+06077,2021,2020,Coccidioidomycosis,environment,0.049,0.028,0,0,0
+06079,2021,2020,Coccidioidomycosis,environment,0.095,0.068,0,0,0
+06081,2021,2020,Coccidioidomycosis,environment,0.68,0.689,0,0,0
+06083,2021,2020,Coccidioidomycosis,environment,0.261,0.236,0,0,0
+06085,2021,2020,Coccidioidomycosis,environment,0.588,0.581,0,0,0
+06087,2021,2020,Coccidioidomycosis,environment,0.559,0.567,0,0,0
+06089,2021,2020,Coccidioidomycosis,environment,0.125,0.105,0,0,0
+06091,2021,2020,Coccidioidomycosis,environment,0.355,0.349,0,0,0
+06093,2021,2020,Coccidioidomycosis,environment,0.443,0.455,0,0,0
+06095,2021,2020,Coccidioidomycosis,environment,0.659,0.659,0,0,0
+06097,2021,2020,Coccidioidomycosis,environment,0.992,0.991,1,1,0
+06099,2021,2020,Coccidioidomycosis,environment,0.199,0.104,0,0,0
+06101,2021,2020,Coccidioidomycosis,environment,0.435,0.421,0,0,0
+06103,2021,2020,Coccidioidomycosis,environment,0.792,0.803,0,1,0
+06105,2021,2020,Coccidioidomycosis,environment,0.374,0.373,0,0,0
+06107,2021,2020,Coccidioidomycosis,environment,0.4,0.386,0,0,0
+06109,2021,2020,Coccidioidomycosis,environment,0.065,0.044,0,0,0
+06111,2021,2020,Coccidioidomycosis,environment,0.717,0.819,0,1,0
+06113,2021,2020,Coccidioidomycosis,environment,0.649,0.66,0,0,0
+06115,2021,2020,Coccidioidomycosis,environment,0.676,0.718,0,0,0
+06001,2021,2020,Cryptosporidiosis,comparison,0.427,0.451,0,0,0
+06003,2021,2020,Cryptosporidiosis,comparison,0.278,0.217,0,0,0
+06005,2021,2020,Cryptosporidiosis,comparison,0.306,0.295,0,0,0
+06007,2021,2020,Cryptosporidiosis,comparison,0.433,0.489,0,0,0
+06009,2021,2020,Cryptosporidiosis,comparison,0.6,0.627,0,0,0
+06011,2021,2020,Cryptosporidiosis,comparison,0.362,0.372,0,0,0
+06013,2021,2020,Cryptosporidiosis,comparison,0.649,0.652,0,0,0
+06015,2021,2020,Cryptosporidiosis,comparison,0.315,0.307,0,0,0
+06017,2021,2020,Cryptosporidiosis,comparison,0.743,0.795,0,0,0
+06019,2021,2020,Cryptosporidiosis,comparison,0.454,0.444,0,0,0
+06021,2021,2020,Cryptosporidiosis,comparison,0.438,0.455,0,0,0
+06023,2021,2020,Cryptosporidiosis,comparison,0.198,0.163,0,0,0
+06025,2021,2020,Cryptosporidiosis,comparison,0.933,0.943,1,1,0
+06027,2021,2020,Cryptosporidiosis,comparison,0.871,0.93,1,1,0
+06029,2021,2020,Cryptosporidiosis,comparison,0.815,0.883,1,1,0
+06031,2021,2020,Cryptosporidiosis,comparison,0.651,0.675,0,0,0
+06033,2021,2020,Cryptosporidiosis,comparison,0.559,0.579,0,0,0
+06035,2021,2020,Cryptosporidiosis,comparison,0.386,0.4,0,0,0
+06037,2021,2020,Cryptosporidiosis,comparison,0.673,0.724,0,0,0
+06039,2021,2020,Cryptosporidiosis,comparison,0.733,0.771,0,0,0
+06041,2021,2020,Cryptosporidiosis,comparison,0.061,0.054,0,0,0
+06043,2021,2020,Cryptosporidiosis,comparison,0.663,0.703,0,0,0
+06045,2021,2020,Cryptosporidiosis,comparison,0.669,0.702,0,0,0
+06047,2021,2020,Cryptosporidiosis,comparison,0.839,0.905,1,1,0
+06049,2021,2020,Cryptosporidiosis,comparison,0.846,0.872,1,1,0
+06051,2021,2020,Cryptosporidiosis,comparison,0.949,0.976,1,1,0
+06053,2021,2020,Cryptosporidiosis,comparison,0.601,0.6,0,0,0
+06055,2021,2020,Cryptosporidiosis,comparison,0.304,0.301,0,0,0
+06057,2021,2020,Cryptosporidiosis,comparison,0.383,0.377,0,0,0
+06059,2021,2020,Cryptosporidiosis,comparison,0.566,0.59,0,0,0
+06061,2021,2020,Cryptosporidiosis,comparison,0.833,0.867,1,1,0
+06063,2021,2020,Cryptosporidiosis,comparison,0.765,0.806,0,1,0
+06065,2021,2020,Cryptosporidiosis,comparison,0.883,0.928,1,1,0
+06067,2021,2020,Cryptosporidiosis,comparison,0.872,0.931,1,1,0
+06069,2021,2020,Cryptosporidiosis,comparison,0.936,0.962,1,1,0
+06071,2021,2020,Cryptosporidiosis,comparison,0.281,0.323,0,0,0
+06073,2021,2020,Cryptosporidiosis,comparison,0.66,0.688,0,0,0
+06075,2021,2020,Cryptosporidiosis,comparison,0.572,0.5,0,0,0
+06077,2021,2020,Cryptosporidiosis,comparison,0.274,0.322,0,0,0
+06079,2021,2020,Cryptosporidiosis,comparison,0.102,0.097,0,0,0
+06081,2021,2020,Cryptosporidiosis,comparison,0.212,0.176,0,0,0
+06083,2021,2020,Cryptosporidiosis,comparison,0.645,0.735,0,0,0
+06085,2021,2020,Cryptosporidiosis,comparison,0.308,0.353,0,0,0
+06087,2021,2020,Cryptosporidiosis,comparison,0.557,0.568,0,0,0
+06089,2021,2020,Cryptosporidiosis,comparison,0.476,0.561,0,0,0
+06091,2021,2020,Cryptosporidiosis,comparison,0.353,0.324,0,0,0
+06093,2021,2020,Cryptosporidiosis,comparison,0.236,0.203,0,0,0
+06095,2021,2020,Cryptosporidiosis,comparison,0.654,0.644,0,0,0
+06097,2021,2020,Cryptosporidiosis,comparison,0.707,0.725,0,0,0
+06099,2021,2020,Cryptosporidiosis,comparison,0.437,0.475,0,0,0
+06101,2021,2020,Cryptosporidiosis,comparison,0.178,0.177,0,0,0
+06103,2021,2020,Cryptosporidiosis,comparison,0.981,0.988,1,1,0
+06105,2021,2020,Cryptosporidiosis,comparison,0.647,0.662,0,0,0
+06107,2021,2020,Cryptosporidiosis,comparison,0.469,0.498,0,0,0
+06109,2021,2020,Cryptosporidiosis,comparison,0.689,0.726,0,0,0
+06111,2021,2020,Cryptosporidiosis,comparison,0.792,0.845,0,1,0
+06113,2021,2020,Cryptosporidiosis,comparison,0.31,0.317,0,0,0
+06115,2021,2020,Cryptosporidiosis,comparison,0.543,0.573,0,0,0
+06001,2021,2020,Early Syphilis,ambiguous,0.043,0.031,0,0,0
+06003,2021,2020,Early Syphilis,ambiguous,0.281,0.282,0,0,0
+06005,2021,2020,Early Syphilis,ambiguous,0.364,0.316,0,0,0
+06007,2021,2020,Early Syphilis,ambiguous,0.606,0.868,0,1,0
+06009,2021,2020,Early Syphilis,ambiguous,0.108,0.079,0,0,0
+06011,2021,2020,Early Syphilis,ambiguous,0.591,0.635,0,0,0
+06013,2021,2020,Early Syphilis,ambiguous,0.367,0.385,0,0,0
+06015,2021,2020,Early Syphilis,ambiguous,0.612,0.624,0,0,0
+06017,2021,2020,Early Syphilis,ambiguous,0.73,0.897,0,1,0
+06019,2021,2020,Early Syphilis,ambiguous,0.383,0.039,0,0,0
+06021,2021,2020,Early Syphilis,ambiguous,0.742,0.827,0,1,0
+06023,2021,2020,Early Syphilis,ambiguous,0.713,0.514,0,0,0
+06025,2021,2020,Early Syphilis,ambiguous,0.394,0.172,0,0,0
+06027,2021,2020,Early Syphilis,ambiguous,0.564,0.546,0,0,0
+06029,2021,2020,Early Syphilis,ambiguous,0.474,0.15,0,0,0
+06031,2021,2020,Early Syphilis,ambiguous,0.007,0.001,0,0,0
+06033,2021,2020,Early Syphilis,ambiguous,1,1,1,1,0
+06035,2021,2020,Early Syphilis,ambiguous,0.745,0.762,0,0,0
+06037,2021,2020,Early Syphilis,ambiguous,0.258,0.225,0,0,0
+06039,2021,2020,Early Syphilis,ambiguous,0.088,0.009,0,0,0
+06041,2021,2020,Early Syphilis,ambiguous,0.468,0.284,0,0,0
+06043,2021,2020,Early Syphilis,ambiguous,0.357,0.33,0,0,0
+06045,2021,2020,Early Syphilis,ambiguous,0.899,0.897,1,1,0
+06047,2021,2020,Early Syphilis,ambiguous,0.226,0.166,0,0,0
+06049,2021,2020,Early Syphilis,ambiguous,0.866,0.869,1,1,0
+06051,2021,2020,Early Syphilis,ambiguous,0.177,0.143,0,0,0
+06053,2021,2020,Early Syphilis,ambiguous,0.364,0.151,0,0,0
+06055,2021,2020,Early Syphilis,ambiguous,0.747,0.618,0,0,0
+06057,2021,2020,Early Syphilis,ambiguous,0.139,0.135,0,0,0
+06059,2021,2020,Early Syphilis,ambiguous,0.297,0.335,0,0,0
+06061,2021,2020,Early Syphilis,ambiguous,0.503,0.631,0,0,0
+06063,2021,2020,Early Syphilis,ambiguous,0.868,0.899,1,1,0
+06065,2021,2020,Early Syphilis,ambiguous,0.313,0.592,0,0,0
+06067,2021,2020,Early Syphilis,ambiguous,0.304,0.281,0,0,0
+06069,2021,2020,Early Syphilis,ambiguous,0.317,0.258,0,0,0
+06071,2021,2020,Early Syphilis,ambiguous,0.506,0.535,0,0,0
+06073,2021,2020,Early Syphilis,ambiguous,0.291,0.183,0,0,0
+06075,2021,2020,Early Syphilis,ambiguous,0.104,0.049,0,0,0
+06077,2021,2020,Early Syphilis,ambiguous,0.004,0,0,0,0
+06079,2021,2020,Early Syphilis,ambiguous,0.123,0.062,0,0,0
+06081,2021,2020,Early Syphilis,ambiguous,0.104,0.274,0,0,0
+06083,2021,2020,Early Syphilis,ambiguous,0.113,0.099,0,0,0
+06085,2021,2020,Early Syphilis,ambiguous,0.132,0.206,0,0,0
+06087,2021,2020,Early Syphilis,ambiguous,0.822,0.587,1,0,1
+06089,2021,2020,Early Syphilis,ambiguous,0.475,0.845,0,1,0
+06091,2021,2020,Early Syphilis,ambiguous,0.148,0.142,0,0,0
+06093,2021,2020,Early Syphilis,ambiguous,0.982,0.996,1,1,0
+06095,2021,2020,Early Syphilis,ambiguous,0.611,0.566,0,0,0
+06097,2021,2020,Early Syphilis,ambiguous,0.021,0.011,0,0,0
+06099,2021,2020,Early Syphilis,ambiguous,0.84,0.715,1,0,1
+06101,2021,2020,Early Syphilis,ambiguous,0.989,1,1,1,0
+06103,2021,2020,Early Syphilis,ambiguous,0.998,1,1,1,0
+06105,2021,2020,Early Syphilis,ambiguous,0.844,0.885,1,1,0
+06107,2021,2020,Early Syphilis,ambiguous,0.989,0.992,1,1,0
+06109,2021,2020,Early Syphilis,ambiguous,0.085,0.054,0,0,0
+06111,2021,2020,Early Syphilis,ambiguous,0.761,0.79,0,0,0
+06113,2021,2020,Early Syphilis,ambiguous,0.361,0.466,0,0,0
+06115,2021,2020,Early Syphilis,ambiguous,0.981,1,1,1,0
+06001,2021,2020,Giardiasis,comparison,0.378,0.376,0,0,0
+06003,2021,2020,Giardiasis,comparison,0.55,0.556,0,0,0
+06005,2021,2020,Giardiasis,comparison,0.347,0.317,0,0,0
+06007,2021,2020,Giardiasis,comparison,0.615,0.61,0,0,0
+06009,2021,2020,Giardiasis,comparison,0.157,0.146,0,0,0
+06011,2021,2020,Giardiasis,comparison,0.522,0.541,0,0,0
+06013,2021,2020,Giardiasis,comparison,0.756,0.804,0,1,0
+06015,2021,2020,Giardiasis,comparison,0.263,0.23,0,0,0
+06017,2021,2020,Giardiasis,comparison,0.576,0.608,0,0,0
+06019,2021,2020,Giardiasis,comparison,0.515,0.496,0,0,0
+06021,2021,2020,Giardiasis,comparison,0.571,0.572,0,0,0
+06023,2021,2020,Giardiasis,comparison,0.264,0.222,0,0,0
+06025,2021,2020,Giardiasis,comparison,0.993,0.998,1,1,0
+06027,2021,2020,Giardiasis,comparison,0.726,0.75,0,0,0
+06029,2021,2020,Giardiasis,comparison,0.795,0.796,0,0,0
+06031,2021,2020,Giardiasis,comparison,0.632,0.656,0,0,0
+06033,2021,2020,Giardiasis,comparison,0.764,0.782,0,0,0
+06035,2021,2020,Giardiasis,comparison,0.508,0.507,0,0,0
+06037,2021,2020,Giardiasis,comparison,0.471,0.451,0,0,0
+06039,2021,2020,Giardiasis,comparison,0.808,0.833,1,1,0
+06041,2021,2020,Giardiasis,comparison,0.208,0.198,0,0,0
+06043,2021,2020,Giardiasis,comparison,0.254,0.254,0,0,0
+06045,2021,2020,Giardiasis,comparison,0.757,0.768,0,0,0
+06047,2021,2020,Giardiasis,comparison,0.431,0.414,0,0,0
+06049,2021,2020,Giardiasis,comparison,0.62,0.619,0,0,0
+06051,2021,2020,Giardiasis,comparison,0.615,0.629,0,0,0
+06053,2021,2020,Giardiasis,comparison,0.415,0.402,0,0,0
+06055,2021,2020,Giardiasis,comparison,0.452,0.459,0,0,0
+06057,2021,2020,Giardiasis,comparison,0.197,0.155,0,0,0
+06059,2021,2020,Giardiasis,comparison,0.45,0.362,0,0,0
+06061,2021,2020,Giardiasis,comparison,0.546,0.532,0,0,0
+06063,2021,2020,Giardiasis,comparison,0.218,0.192,0,0,0
+06065,2021,2020,Giardiasis,comparison,0.887,0.904,1,1,0
+06067,2021,2020,Giardiasis,comparison,0.572,0.617,0,0,0
+06069,2021,2020,Giardiasis,comparison,0.25,0.232,0,0,0
+06071,2021,2020,Giardiasis,comparison,0.581,0.572,0,0,0
+06073,2021,2020,Giardiasis,comparison,0.129,0.074,0,0,0
+06075,2021,2020,Giardiasis,comparison,0.392,0.348,0,0,0
+06077,2021,2020,Giardiasis,comparison,0.371,0.346,0,0,0
+06079,2021,2020,Giardiasis,comparison,0.249,0.222,0,0,0
+06081,2021,2020,Giardiasis,comparison,0.309,0.283,0,0,0
+06083,2021,2020,Giardiasis,comparison,0.919,0.933,1,1,0
+06085,2021,2020,Giardiasis,comparison,0.23,0.218,0,0,0
+06087,2021,2020,Giardiasis,comparison,0.793,0.801,0,1,0
+06089,2021,2020,Giardiasis,comparison,0.766,0.8,0,1,0
+06091,2021,2020,Giardiasis,comparison,0.132,0.12,0,0,0
+06093,2021,2020,Giardiasis,comparison,0.272,0.225,0,0,0
+06095,2021,2020,Giardiasis,comparison,0.53,0.52,0,0,0
+06097,2021,2020,Giardiasis,comparison,0.329,0.314,0,0,0
+06099,2021,2020,Giardiasis,comparison,0.609,0.696,0,0,0
+06101,2021,2020,Giardiasis,comparison,0.685,0.694,0,0,0
+06103,2021,2020,Giardiasis,comparison,0.516,0.508,0,0,0
+06105,2021,2020,Giardiasis,comparison,0.555,0.583,0,0,0
+06107,2021,2020,Giardiasis,comparison,0.241,0.199,0,0,0
+06109,2021,2020,Giardiasis,comparison,0.571,0.552,0,0,0
+06111,2021,2020,Giardiasis,comparison,0.591,0.579,0,0,0
+06113,2021,2020,Giardiasis,comparison,0.526,0.553,0,0,0
+06115,2021,2020,Giardiasis,comparison,0.648,0.675,0,0,0
+06001,2021,2020,Gonorrhea,review_sti,0.427,0.34,0,0,0
+06003,2021,2020,Gonorrhea,review_sti,0.639,0.631,0,0,0
+06005,2021,2020,Gonorrhea,review_sti,0.44,0.653,0,0,0
+06007,2021,2020,Gonorrhea,review_sti,0.617,0.722,0,0,0
+06009,2021,2020,Gonorrhea,review_sti,0.451,0.521,0,0,0
+06011,2021,2020,Gonorrhea,review_sti,0.829,0.907,1,1,0
+06013,2021,2020,Gonorrhea,review_sti,0.387,0.412,0,0,0
+06015,2021,2020,Gonorrhea,review_sti,0.021,0.006,0,0,0
+06017,2021,2020,Gonorrhea,review_sti,0.288,0.249,0,0,0
+06019,2021,2020,Gonorrhea,review_sti,0.584,0.601,0,0,0
+06021,2021,2020,Gonorrhea,review_sti,0.477,0.406,0,0,0
+06023,2021,2020,Gonorrhea,review_sti,0.155,0.169,0,0,0
+06025,2021,2020,Gonorrhea,review_sti,0.809,0.783,1,0,1
+06027,2021,2020,Gonorrhea,review_sti,0.668,0.969,0,1,0
+06029,2021,2020,Gonorrhea,review_sti,0.399,0.256,0,0,0
+06031,2021,2020,Gonorrhea,review_sti,0.509,0.561,0,0,0
+06033,2021,2020,Gonorrhea,review_sti,0.392,0.116,0,0,0
+06035,2021,2020,Gonorrhea,review_sti,0.253,0.326,0,0,0
+06037,2021,2020,Gonorrhea,review_sti,0.627,0.576,0,0,0
+06039,2021,2020,Gonorrhea,review_sti,0.237,0.099,0,0,0
+06041,2021,2020,Gonorrhea,review_sti,0.396,0.156,0,0,0
+06043,2021,2020,Gonorrhea,review_sti,0.329,0.3,0,0,0
+06045,2021,2020,Gonorrhea,review_sti,0.936,0.911,1,1,0
+06047,2021,2020,Gonorrhea,review_sti,0.221,0.483,0,0,0
+06049,2021,2020,Gonorrhea,review_sti,0.771,0.882,0,1,0
+06051,2021,2020,Gonorrhea,review_sti,0.365,0.386,0,0,0
+06053,2021,2020,Gonorrhea,review_sti,0.903,0.844,1,1,0
+06055,2021,2020,Gonorrhea,review_sti,0.895,0.854,1,1,0
+06057,2021,2020,Gonorrhea,review_sti,0.553,0.467,0,0,0
+06059,2021,2020,Gonorrhea,review_sti,0.815,0.874,1,1,0
+06061,2021,2020,Gonorrhea,review_sti,0.572,0.425,0,0,0
+06063,2021,2020,Gonorrhea,review_sti,0.355,0.467,0,0,0
+06065,2021,2020,Gonorrhea,review_sti,0.728,0.708,0,0,0
+06067,2021,2020,Gonorrhea,review_sti,0.547,0.671,0,0,0
+06069,2021,2020,Gonorrhea,review_sti,0.368,0.178,0,0,0
+06071,2021,2020,Gonorrhea,review_sti,0.852,0.806,1,1,0
+06073,2021,2020,Gonorrhea,review_sti,0.748,0.669,0,0,0
+06075,2021,2020,Gonorrhea,review_sti,0.314,0.087,0,0,0
+06077,2021,2020,Gonorrhea,review_sti,0.555,0.494,0,0,0
+06079,2021,2020,Gonorrhea,review_sti,0.463,0.269,0,0,0
+06081,2021,2020,Gonorrhea,review_sti,0.329,0.364,0,0,0
+06083,2021,2020,Gonorrhea,review_sti,0.621,0.547,0,0,0
+06085,2021,2020,Gonorrhea,review_sti,0.404,0.36,0,0,0
+06087,2021,2020,Gonorrhea,review_sti,0.543,0.288,0,0,0
+06089,2021,2020,Gonorrhea,review_sti,0.713,0.796,0,0,0
+06091,2021,2020,Gonorrhea,review_sti,0.186,0.133,0,0,0
+06093,2021,2020,Gonorrhea,review_sti,0.622,0.925,0,1,0
+06095,2021,2020,Gonorrhea,review_sti,0.567,0.604,0,0,0
+06097,2021,2020,Gonorrhea,review_sti,0.347,0.392,0,0,0
+06099,2021,2020,Gonorrhea,review_sti,0.442,0.74,0,0,0
+06101,2021,2020,Gonorrhea,review_sti,0.316,0.378,0,0,0
+06103,2021,2020,Gonorrhea,review_sti,0.445,0.43,0,0,0
+06105,2021,2020,Gonorrhea,review_sti,0.482,0.331,0,0,0
+06107,2021,2020,Gonorrhea,review_sti,0.353,0.319,0,0,0
+06109,2021,2020,Gonorrhea,review_sti,0.683,0.802,0,1,0
+06111,2021,2020,Gonorrhea,review_sti,0.73,0.767,0,0,0
+06113,2021,2020,Gonorrhea,review_sti,0.579,0.587,0,0,0
+06115,2021,2020,Gonorrhea,review_sti,0.245,0.357,0,0,0
+06001,2021,2020,Legionellosis,environment,0.287,0.275,0,0,0
+06003,2021,2020,Legionellosis,environment,0.445,0.446,0,0,0
+06005,2021,2020,Legionellosis,environment,0.744,0.756,0,0,0
+06007,2021,2020,Legionellosis,environment,0.571,0.588,0,0,0
+06009,2021,2020,Legionellosis,environment,0.809,0.823,1,1,0
+06011,2021,2020,Legionellosis,environment,0.087,0.087,0,0,0
+06013,2021,2020,Legionellosis,environment,0.544,0.519,0,0,0
+06015,2021,2020,Legionellosis,environment,0.258,0.253,0,0,0
+06017,2021,2020,Legionellosis,environment,0.823,0.85,1,1,0
+06019,2021,2020,Legionellosis,environment,0.681,0.721,0,0,0
+06021,2021,2020,Legionellosis,environment,0.23,0.21,0,0,0
+06023,2021,2020,Legionellosis,environment,0.285,0.293,0,0,0
+06025,2021,2020,Legionellosis,environment,0.336,0.321,0,0,0
+06027,2021,2020,Legionellosis,environment,0.305,0.294,0,0,0
+06029,2021,2020,Legionellosis,environment,0.909,0.93,1,1,0
+06031,2021,2020,Legionellosis,environment,0.741,0.76,0,0,0
+06033,2021,2020,Legionellosis,environment,0.115,0.113,0,0,0
+06035,2021,2020,Legionellosis,environment,0.631,0.635,0,0,0
+06037,2021,2020,Legionellosis,environment,0.093,0.049,0,0,0
+06039,2021,2020,Legionellosis,environment,0.926,0.955,1,1,0
+06041,2021,2020,Legionellosis,environment,0.768,0.8,0,1,0
+06043,2021,2020,Legionellosis,environment,0.64,0.662,0,0,0
+06045,2021,2020,Legionellosis,environment,0.988,0.993,1,1,0
+06047,2021,2020,Legionellosis,environment,0.911,0.927,1,1,0
+06049,2021,2020,Legionellosis,environment,0.007,0.005,0,0,0
+06051,2021,2020,Legionellosis,environment,0.355,0.35,0,0,0
+06053,2021,2020,Legionellosis,environment,0.42,0.409,0,0,0
+06055,2021,2020,Legionellosis,environment,0.551,0.559,0,0,0
+06057,2021,2020,Legionellosis,environment,0.71,0.725,0,0,0
+06059,2021,2020,Legionellosis,environment,0.826,0.876,1,1,0
+06061,2021,2020,Legionellosis,environment,0.169,0.157,0,0,0
+06063,2021,2020,Legionellosis,environment,0.287,0.274,0,0,0
+06065,2021,2020,Legionellosis,environment,0.682,0.699,0,0,0
+06067,2021,2020,Legionellosis,environment,0.465,0.452,0,0,0
+06069,2021,2020,Legionellosis,environment,0.795,0.799,0,0,0
+06071,2021,2020,Legionellosis,environment,0.369,0.392,0,0,0
+06073,2021,2020,Legionellosis,environment,0.837,0.855,1,1,0
+06075,2021,2020,Legionellosis,environment,0.4,0.387,0,0,0
+06077,2021,2020,Legionellosis,environment,0.49,0.566,0,0,0
+06079,2021,2020,Legionellosis,environment,0.991,0.994,1,1,0
+06081,2021,2020,Legionellosis,environment,0.535,0.526,0,0,0
+06083,2021,2020,Legionellosis,environment,0.589,0.591,0,0,0
+06085,2021,2020,Legionellosis,environment,0.525,0.486,0,0,0
+06087,2021,2020,Legionellosis,environment,0.794,0.838,0,1,0
+06089,2021,2020,Legionellosis,environment,0.599,0.611,0,0,0
+06091,2021,2020,Legionellosis,environment,0.385,0.391,0,0,0
+06093,2021,2020,Legionellosis,environment,0.14,0.135,0,0,0
+06095,2021,2020,Legionellosis,environment,0.293,0.274,0,0,0
+06097,2021,2020,Legionellosis,environment,0.835,0.867,1,1,0
+06099,2021,2020,Legionellosis,environment,0.261,0.237,0,0,0
+06101,2021,2020,Legionellosis,environment,0.417,0.408,0,0,0
+06103,2021,2020,Legionellosis,environment,0.628,0.64,0,0,0
+06105,2021,2020,Legionellosis,environment,0.296,0.301,0,0,0
+06107,2021,2020,Legionellosis,environment,0.976,0.983,1,1,0
+06109,2021,2020,Legionellosis,environment,0.389,0.371,0,0,0
+06111,2021,2020,Legionellosis,environment,0.944,0.96,1,1,0
+06113,2021,2020,Legionellosis,environment,0.589,0.608,0,0,0
+06115,2021,2020,Legionellosis,environment,0.879,0.902,1,1,0
+06001,2021,2020,Listeriosis,comparison,0.368,0.358,0,0,0
+06003,2021,2020,Listeriosis,comparison,0.504,0.503,0,0,0
+06005,2021,2020,Listeriosis,comparison,0.486,0.49,0,0,0
+06007,2021,2020,Listeriosis,comparison,0.852,0.847,1,1,0
+06009,2021,2020,Listeriosis,comparison,0.457,0.464,0,0,0
+06011,2021,2020,Listeriosis,comparison,0.484,0.478,0,0,0
+06013,2021,2020,Listeriosis,comparison,0.22,0.207,0,0,0
+06015,2021,2020,Listeriosis,comparison,0.111,0.1,0,0,0
+06017,2021,2020,Listeriosis,comparison,0.732,0.739,0,0,0
+06019,2021,2020,Listeriosis,comparison,0.15,0.128,0,0,0
+06021,2021,2020,Listeriosis,comparison,0.929,0.937,1,1,0
+06023,2021,2020,Listeriosis,comparison,0.598,0.605,0,0,0
+06025,2021,2020,Listeriosis,comparison,0.616,0.619,0,0,0
+06027,2021,2020,Listeriosis,comparison,0.456,0.456,0,0,0
+06029,2021,2020,Listeriosis,comparison,0.384,0.369,0,0,0
+06031,2021,2020,Listeriosis,comparison,0.899,0.908,1,1,0
+06033,2021,2020,Listeriosis,comparison,0.561,0.558,0,0,0
+06035,2021,2020,Listeriosis,comparison,0.705,0.701,0,0,0
+06037,2021,2020,Listeriosis,comparison,0.422,0.419,0,0,0
+06039,2021,2020,Listeriosis,comparison,0.555,0.551,0,0,0
+06041,2021,2020,Listeriosis,comparison,0.077,0.074,0,0,0
+06043,2021,2020,Listeriosis,comparison,0.499,0.503,0,0,0
+06045,2021,2020,Listeriosis,comparison,0.963,0.961,1,1,0
+06047,2021,2020,Listeriosis,comparison,0.079,0.069,0,0,0
+06049,2021,2020,Listeriosis,comparison,0.47,0.473,0,0,0
+06051,2021,2020,Listeriosis,comparison,0.48,0.483,0,0,0
+06053,2021,2020,Listeriosis,comparison,0.383,0.376,0,0,0
+06055,2021,2020,Listeriosis,comparison,0.283,0.277,0,0,0
+06057,2021,2020,Listeriosis,comparison,0.39,0.379,0,0,0
+06059,2021,2020,Listeriosis,comparison,0.618,0.628,0,0,0
+06061,2021,2020,Listeriosis,comparison,0.523,0.504,0,0,0
+06063,2021,2020,Listeriosis,comparison,0.512,0.509,0,0,0
+06065,2021,2020,Listeriosis,comparison,0.44,0.45,0,0,0
+06067,2021,2020,Listeriosis,comparison,0.621,0.62,0,0,0
+06069,2021,2020,Listeriosis,comparison,0.638,0.63,0,0,0
+06071,2021,2020,Listeriosis,comparison,0.828,0.833,1,1,0
+06073,2021,2020,Listeriosis,comparison,0.366,0.378,0,0,0
+06075,2021,2020,Listeriosis,comparison,0.254,0.224,0,0,0
+06077,2021,2020,Listeriosis,comparison,0.37,0.369,0,0,0
+06079,2021,2020,Listeriosis,comparison,0.185,0.175,0,0,0
+06081,2021,2020,Listeriosis,comparison,0.679,0.697,0,0,0
+06083,2021,2020,Listeriosis,comparison,0.497,0.513,0,0,0
+06085,2021,2020,Listeriosis,comparison,0.196,0.187,0,0,0
+06087,2021,2020,Listeriosis,comparison,0.084,0.07,0,0,0
+06089,2021,2020,Listeriosis,comparison,0.759,0.757,0,0,0
+06091,2021,2020,Listeriosis,comparison,0.493,0.493,0,0,0
+06093,2021,2020,Listeriosis,comparison,0.494,0.503,0,0,0
+06095,2021,2020,Listeriosis,comparison,0.875,0.894,1,1,0
+06097,2021,2020,Listeriosis,comparison,0.29,0.288,0,0,0
+06099,2021,2020,Listeriosis,comparison,0.563,0.556,0,0,0
+06101,2021,2020,Listeriosis,comparison,0.974,0.98,1,1,0
+06103,2021,2020,Listeriosis,comparison,0.474,0.474,0,0,0
+06105,2021,2020,Listeriosis,comparison,0.482,0.48,0,0,0
+06107,2021,2020,Listeriosis,comparison,0.23,0.213,0,0,0
+06109,2021,2020,Listeriosis,comparison,0.668,0.66,0,0,0
+06111,2021,2020,Listeriosis,comparison,0.522,0.519,0,0,0
+06113,2021,2020,Listeriosis,comparison,0.345,0.343,0,0,0
+06115,2021,2020,Listeriosis,comparison,0.081,0.08,0,0,0
+06001,2021,2020,Lyme Disease,environment,0.496,0.511,0,0,0
+06003,2021,2020,Lyme Disease,environment,0.885,0.884,1,1,0
+06005,2021,2020,Lyme Disease,environment,0.271,0.278,0,0,0
+06007,2021,2020,Lyme Disease,environment,0.124,0.109,0,0,0
+06009,2021,2020,Lyme Disease,environment,0.861,0.883,1,1,0
+06011,2021,2020,Lyme Disease,environment,0.739,0.737,0,0,0
+06013,2021,2020,Lyme Disease,environment,0.543,0.546,0,0,0
+06015,2021,2020,Lyme Disease,environment,0.054,0.045,0,0,0
+06017,2021,2020,Lyme Disease,environment,0.065,0.047,0,0,0
+06019,2021,2020,Lyme Disease,environment,0.164,0.145,0,0,0
+06021,2021,2020,Lyme Disease,environment,0.841,0.865,1,1,0
+06023,2021,2020,Lyme Disease,environment,0.084,0.078,0,0,0
+06025,2021,2020,Lyme Disease,environment,0.522,0.531,0,0,0
+06027,2021,2020,Lyme Disease,environment,0.027,0.027,0,0,0
+06029,2021,2020,Lyme Disease,environment,0.032,0.03,0,0,0
+06031,2021,2020,Lyme Disease,environment,0.786,0.792,0,0,0
+06033,2021,2020,Lyme Disease,environment,0.523,0.519,0,0,0
+06035,2021,2020,Lyme Disease,environment,0.173,0.168,0,0,0
+06037,2021,2020,Lyme Disease,environment,0.205,0.167,0,0,0
+06039,2021,2020,Lyme Disease,environment,0.605,0.624,0,0,0
+06041,2021,2020,Lyme Disease,environment,0.467,0.438,0,0,0
+06043,2021,2020,Lyme Disease,environment,0.118,0.106,0,0,0
+06045,2021,2020,Lyme Disease,environment,0.719,0.744,0,0,0
+06047,2021,2020,Lyme Disease,environment,0.113,0.121,0,0,0
+06049,2021,2020,Lyme Disease,environment,0.736,0.712,0,0,0
+06051,2021,2020,Lyme Disease,environment,0.021,0.022,0,0,0
+06053,2021,2020,Lyme Disease,environment,0.518,0.514,0,0,0
+06055,2021,2020,Lyme Disease,environment,0.316,0.314,0,0,0
+06057,2021,2020,Lyme Disease,environment,0.045,0.04,0,0,0
+06059,2021,2020,Lyme Disease,environment,0.023,0.022,0,0,0
+06061,2021,2020,Lyme Disease,environment,0.047,0.041,0,0,0
+06063,2021,2020,Lyme Disease,environment,0.441,0.444,0,0,0
+06065,2021,2020,Lyme Disease,environment,0.598,0.606,0,0,0
+06067,2021,2020,Lyme Disease,environment,0.165,0.166,0,0,0
+06069,2021,2020,Lyme Disease,environment,0.134,0.125,0,0,0
+06071,2021,2020,Lyme Disease,environment,0.826,0.848,1,1,0
+06073,2021,2020,Lyme Disease,environment,0.303,0.265,0,0,0
+06075,2021,2020,Lyme Disease,environment,0.857,0.885,1,1,0
+06077,2021,2020,Lyme Disease,environment,0.553,0.551,0,0,0
+06079,2021,2020,Lyme Disease,environment,0.623,0.648,0,0,0
+06081,2021,2020,Lyme Disease,environment,0.06,0.054,0,0,0
+06083,2021,2020,Lyme Disease,environment,0.314,0.304,0,0,0
+06085,2021,2020,Lyme Disease,environment,0.397,0.391,0,0,0
+06087,2021,2020,Lyme Disease,environment,0.551,0.538,0,0,0
+06089,2021,2020,Lyme Disease,environment,0.246,0.236,0,0,0
+06091,2021,2020,Lyme Disease,environment,0.503,0.518,0,0,0
+06093,2021,2020,Lyme Disease,environment,0.772,0.782,0,0,0
+06095,2021,2020,Lyme Disease,environment,0.832,0.863,1,1,0
+06097,2021,2020,Lyme Disease,environment,0.122,0.112,0,0,0
+06099,2021,2020,Lyme Disease,environment,0.652,0.661,0,0,0
+06101,2021,2020,Lyme Disease,environment,0.266,0.255,0,0,0
+06103,2021,2020,Lyme Disease,environment,0.325,0.323,0,0,0
+06105,2021,2020,Lyme Disease,environment,0.032,0.029,0,0,0
+06107,2021,2020,Lyme Disease,environment,0.597,0.62,0,0,0
+06109,2021,2020,Lyme Disease,environment,0.299,0.302,0,0,0
+06111,2021,2020,Lyme Disease,environment,0.598,0.59,0,0,0
+06113,2021,2020,Lyme Disease,environment,0.508,0.513,0,0,0
+06115,2021,2020,Lyme Disease,environment,0.808,0.818,1,1,0
+06001,2021,2020,Malaria,review_travel,0.542,0.529,0,0,0
+06003,2021,2020,Malaria,review_travel,0.549,0.547,0,0,0
+06005,2021,2020,Malaria,review_travel,0.589,0.583,0,0,0
+06007,2021,2020,Malaria,review_travel,0.854,0.863,1,1,0
+06009,2021,2020,Malaria,review_travel,0.102,0.105,0,0,0
+06011,2021,2020,Malaria,review_travel,0.54,0.545,0,0,0
+06013,2021,2020,Malaria,review_travel,0.52,0.526,0,0,0
+06015,2021,2020,Malaria,review_travel,0.57,0.57,0,0,0
+06017,2021,2020,Malaria,review_travel,0.363,0.351,0,0,0
+06019,2021,2020,Malaria,review_travel,0.167,0.153,0,0,0
+06021,2021,2020,Malaria,review_travel,0.26,0.264,0,0,0
+06023,2021,2020,Malaria,review_travel,0.467,0.46,0,0,0
+06025,2021,2020,Malaria,review_travel,0.583,0.589,0,0,0
+06027,2021,2020,Malaria,review_travel,0.533,0.555,0,0,0
+06029,2021,2020,Malaria,review_travel,0.767,0.786,0,0,0
+06031,2021,2020,Malaria,review_travel,0.805,0.792,1,0,1
+06033,2021,2020,Malaria,review_travel,0.781,0.797,0,0,0
+06035,2021,2020,Malaria,review_travel,0.573,0.574,0,0,0
+06037,2021,2020,Malaria,review_travel,0.679,0.665,0,0,0
+06039,2021,2020,Malaria,review_travel,0.565,0.564,0,0,0
+06041,2021,2020,Malaria,review_travel,0.238,0.229,0,0,0
+06043,2021,2020,Malaria,review_travel,0.552,0.568,0,0,0
+06045,2021,2020,Malaria,review_travel,0.148,0.148,0,0,0
+06047,2021,2020,Malaria,review_travel,0.204,0.181,0,0,0
+06049,2021,2020,Malaria,review_travel,0.99,0.994,1,1,0
+06051,2021,2020,Malaria,review_travel,0.156,0.148,0,0,0
+06053,2021,2020,Malaria,review_travel,0.445,0.432,0,0,0
+06055,2021,2020,Malaria,review_travel,0.24,0.233,0,0,0
+06057,2021,2020,Malaria,review_travel,0.463,0.449,0,0,0
+06059,2021,2020,Malaria,review_travel,0.442,0.435,0,0,0
+06061,2021,2020,Malaria,review_travel,0.795,0.821,0,1,0
+06063,2021,2020,Malaria,review_travel,0.588,0.59,0,0,0
+06065,2021,2020,Malaria,review_travel,0.358,0.341,0,0,0
+06067,2021,2020,Malaria,review_travel,0.943,0.974,1,1,0
+06069,2021,2020,Malaria,review_travel,0.542,0.545,0,0,0
+06071,2021,2020,Malaria,review_travel,0.693,0.693,0,0,0
+06073,2021,2020,Malaria,review_travel,0.688,0.706,0,0,0
+06075,2021,2020,Malaria,review_travel,0.3,0.294,0,0,0
+06077,2021,2020,Malaria,review_travel,0.446,0.467,0,0,0
+06079,2021,2020,Malaria,review_travel,0.595,0.608,0,0,0
+06081,2021,2020,Malaria,review_travel,0.619,0.636,0,0,0
+06083,2021,2020,Malaria,review_travel,0.491,0.489,0,0,0
+06085,2021,2020,Malaria,review_travel,0.451,0.469,0,0,0
+06087,2021,2020,Malaria,review_travel,0.373,0.372,0,0,0
+06089,2021,2020,Malaria,review_travel,0.177,0.157,0,0,0
+06091,2021,2020,Malaria,review_travel,0.537,0.537,0,0,0
+06093,2021,2020,Malaria,review_travel,0.462,0.457,0,0,0
+06095,2021,2020,Malaria,review_travel,0.815,0.831,1,1,0
+06097,2021,2020,Malaria,review_travel,0.254,0.257,0,0,0
+06099,2021,2020,Malaria,review_travel,0.699,0.723,0,0,0
+06101,2021,2020,Malaria,review_travel,0.343,0.313,0,0,0
+06103,2021,2020,Malaria,review_travel,0.18,0.18,0,0,0
+06105,2021,2020,Malaria,review_travel,0.526,0.537,0,0,0
+06107,2021,2020,Malaria,review_travel,0.297,0.296,0,0,0
+06109,2021,2020,Malaria,review_travel,0.301,0.301,0,0,0
+06111,2021,2020,Malaria,review_travel,0.588,0.591,0,0,0
+06113,2021,2020,Malaria,review_travel,0.259,0.255,0,0,0
+06115,2021,2020,Malaria,review_travel,0.581,0.563,0,0,0
+06001,2021,2020,Salmonellosis,comparison,0.102,0.079,0,0,0
+06003,2021,2020,Salmonellosis,comparison,0.808,0.796,1,0,1
+06005,2021,2020,Salmonellosis,comparison,0.818,0.84,1,1,0
+06007,2021,2020,Salmonellosis,comparison,0.6,0.604,0,0,0
+06009,2021,2020,Salmonellosis,comparison,0.536,0.551,0,0,0
+06011,2021,2020,Salmonellosis,comparison,0.407,0.39,0,0,0
+06013,2021,2020,Salmonellosis,comparison,0.671,0.715,0,0,0
+06015,2021,2020,Salmonellosis,comparison,0.256,0.249,0,0,0
+06017,2021,2020,Salmonellosis,comparison,0.535,0.541,0,0,0
+06019,2021,2020,Salmonellosis,comparison,0.097,0.068,0,0,0
+06021,2021,2020,Salmonellosis,comparison,0.637,0.637,0,0,0
+06023,2021,2020,Salmonellosis,comparison,0.061,0.053,0,0,0
+06025,2021,2020,Salmonellosis,comparison,0.923,0.941,1,1,0
+06027,2021,2020,Salmonellosis,comparison,0.386,0.377,0,0,0
+06029,2021,2020,Salmonellosis,comparison,0.526,0.561,0,0,0
+06031,2021,2020,Salmonellosis,comparison,0.734,0.772,0,0,0
+06033,2021,2020,Salmonellosis,comparison,0.684,0.686,0,0,0
+06035,2021,2020,Salmonellosis,comparison,0.596,0.587,0,0,0
+06037,2021,2020,Salmonellosis,comparison,0.634,0.623,0,0,0
+06039,2021,2020,Salmonellosis,comparison,0.205,0.181,0,0,0
+06041,2021,2020,Salmonellosis,comparison,0.202,0.181,0,0,0
+06043,2021,2020,Salmonellosis,comparison,0.317,0.304,0,0,0
+06045,2021,2020,Salmonellosis,comparison,0.755,0.781,0,0,0
+06047,2021,2020,Salmonellosis,comparison,0.338,0.331,0,0,0
+06049,2021,2020,Salmonellosis,comparison,0.286,0.283,0,0,0
+06051,2021,2020,Salmonellosis,comparison,0.921,0.926,1,1,0
+06053,2021,2020,Salmonellosis,comparison,0.132,0.099,0,0,0
+06055,2021,2020,Salmonellosis,comparison,0.455,0.434,0,0,0
+06057,2021,2020,Salmonellosis,comparison,0.711,0.7,0,0,0
+06059,2021,2020,Salmonellosis,comparison,0.42,0.388,0,0,0
+06061,2021,2020,Salmonellosis,comparison,0.739,0.78,0,0,0
+06063,2021,2020,Salmonellosis,comparison,0.131,0.12,0,0,0
+06065,2021,2020,Salmonellosis,comparison,0.892,0.903,1,1,0
+06067,2021,2020,Salmonellosis,comparison,0.621,0.661,0,0,0
+06069,2021,2020,Salmonellosis,comparison,0.549,0.497,0,0,0
+06071,2021,2020,Salmonellosis,comparison,0.907,0.927,1,1,0
+06073,2021,2020,Salmonellosis,comparison,0.92,0.944,1,1,0
+06075,2021,2020,Salmonellosis,comparison,0.075,0.063,0,0,0
+06077,2021,2020,Salmonellosis,comparison,0.27,0.247,0,0,0
+06079,2021,2020,Salmonellosis,comparison,0.173,0.139,0,0,0
+06081,2021,2020,Salmonellosis,comparison,0.072,0.048,0,0,0
+06083,2021,2020,Salmonellosis,comparison,0.429,0.438,0,0,0
+06085,2021,2020,Salmonellosis,comparison,0.365,0.304,0,0,0
+06087,2021,2020,Salmonellosis,comparison,0.077,0.054,0,0,0
+06089,2021,2020,Salmonellosis,comparison,0.876,0.898,1,1,0
+06091,2021,2020,Salmonellosis,comparison,0.516,0.529,0,0,0
+06093,2021,2020,Salmonellosis,comparison,0.746,0.765,0,0,0
+06095,2021,2020,Salmonellosis,comparison,0.409,0.415,0,0,0
+06097,2021,2020,Salmonellosis,comparison,0.583,0.611,0,0,0
+06099,2021,2020,Salmonellosis,comparison,0.009,0.001,0,0,0
+06101,2021,2020,Salmonellosis,comparison,0.447,0.445,0,0,0
+06103,2021,2020,Salmonellosis,comparison,0.839,0.843,1,1,0
+06105,2021,2020,Salmonellosis,comparison,0.627,0.619,0,0,0
+06107,2021,2020,Salmonellosis,comparison,0.246,0.223,0,0,0
+06109,2021,2020,Salmonellosis,comparison,0.694,0.713,0,0,0
+06111,2021,2020,Salmonellosis,comparison,0.972,0.977,1,1,0
+06113,2021,2020,Salmonellosis,comparison,0.43,0.427,0,0,0
+06115,2021,2020,Salmonellosis,comparison,0.598,0.611,0,0,0
+06001,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.348,0.33,0,0,0
+06003,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.487,0.515,0,0,0
+06005,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.573,0.571,0,0,0
+06007,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.082,0.067,0,0,0
+06009,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.088,0.066,0,0,0
+06011,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.259,0.245,0,0,0
+06013,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.278,0.271,0,0,0
+06015,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.325,0.31,0,0,0
+06017,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.608,0.624,0,0,0
+06019,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.767,0.81,0,1,0
+06021,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.138,0.12,0,0,0
+06023,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.002,0.001,0,0,0
+06025,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,1,1,1,1,0
+06027,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.526,0.525,0,0,0
+06029,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.828,0.892,1,1,0
+06031,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.717,0.712,0,0,0
+06033,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.854,0.89,1,1,0
+06035,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.093,0.058,0,0,0
+06037,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.924,0.952,1,1,0
+06039,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.839,0.846,1,1,0
+06041,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.407,0.397,0,0,0
+06043,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.564,0.571,0,0,0
+06045,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.864,0.904,1,1,0
+06047,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.703,0.741,0,0,0
+06049,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.405,0.414,0,0,0
+06051,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.421,0.421,0,0,0
+06053,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.113,0.063,0,0,0
+06055,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.638,0.675,0,0,0
+06057,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.577,0.592,0,0,0
+06059,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.854,0.888,1,1,0
+06061,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.164,0.158,0,0,0
+06063,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.684,0.699,0,0,0
+06065,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.951,0.981,1,1,0
+06067,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.393,0.404,0,0,0
+06069,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.773,0.828,0,1,0
+06071,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.936,0.959,1,1,0
+06073,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.499,0.461,0,0,0
+06075,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.564,0.575,0,0,0
+06077,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.556,0.586,0,0,0
+06079,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.443,0.428,0,0,0
+06081,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.392,0.413,0,0,0
+06083,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.913,0.929,1,1,0
+06085,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.24,0.193,0,0,0
+06087,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.229,0.219,0,0,0
+06089,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.56,0.534,0,0,0
+06091,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.325,0.308,0,0,0
+06093,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.287,0.258,0,0,0
+06095,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.392,0.391,0,0,0
+06097,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.462,0.498,0,0,0
+06099,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.162,0.126,0,0,0
+06101,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.409,0.348,0,0,0
+06103,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.851,0.843,1,1,0
+06105,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.232,0.216,0,0,0
+06107,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.587,0.615,0,0,0
+06109,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.382,0.367,0,0,0
+06111,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.975,0.99,1,1,0
+06113,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.341,0.332,0,0,0
+06115,2021,2020,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.357,0.345,0,0,0
+06001,2021,2020,Shigellosis,comparison,0.631,0.652,0,0,0
+06003,2021,2020,Shigellosis,comparison,0.488,0.486,0,0,0
+06005,2021,2020,Shigellosis,comparison,0.94,0.954,1,1,0
+06007,2021,2020,Shigellosis,comparison,0.073,0.058,0,0,0
+06009,2021,2020,Shigellosis,comparison,0.839,0.849,1,1,0
+06011,2021,2020,Shigellosis,comparison,0.271,0.264,0,0,0
+06013,2021,2020,Shigellosis,comparison,0.817,0.856,1,1,0
+06015,2021,2020,Shigellosis,comparison,0.714,0.71,0,0,0
+06017,2021,2020,Shigellosis,comparison,0.622,0.628,0,0,0
+06019,2021,2020,Shigellosis,comparison,0.448,0.435,0,0,0
+06021,2021,2020,Shigellosis,comparison,0.176,0.17,0,0,0
+06023,2021,2020,Shigellosis,comparison,0.238,0.24,0,0,0
+06025,2021,2020,Shigellosis,comparison,0.551,0.529,0,0,0
+06027,2021,2020,Shigellosis,comparison,0.3,0.304,0,0,0
+06029,2021,2020,Shigellosis,comparison,0.672,0.675,0,0,0
+06031,2021,2020,Shigellosis,comparison,0.804,0.81,1,1,0
+06033,2021,2020,Shigellosis,comparison,0.795,0.809,0,1,0
+06035,2021,2020,Shigellosis,comparison,0.503,0.491,0,0,0
+06037,2021,2020,Shigellosis,comparison,0.817,0.845,1,1,0
+06039,2021,2020,Shigellosis,comparison,0.076,0.057,0,0,0
+06041,2021,2020,Shigellosis,comparison,0.703,0.727,0,0,0
+06043,2021,2020,Shigellosis,comparison,0.697,0.708,0,0,0
+06045,2021,2020,Shigellosis,comparison,0.837,0.851,1,1,0
+06047,2021,2020,Shigellosis,comparison,0.158,0.124,0,0,0
+06049,2021,2020,Shigellosis,comparison,0.935,0.937,1,1,0
+06051,2021,2020,Shigellosis,comparison,0.367,0.366,0,0,0
+06053,2021,2020,Shigellosis,comparison,0.227,0.186,0,0,0
+06055,2021,2020,Shigellosis,comparison,0.702,0.722,0,0,0
+06057,2021,2020,Shigellosis,comparison,0.357,0.333,0,0,0
+06059,2021,2020,Shigellosis,comparison,0.695,0.705,0,0,0
+06061,2021,2020,Shigellosis,comparison,0.539,0.534,0,0,0
+06063,2021,2020,Shigellosis,comparison,0.309,0.292,0,0,0
+06065,2021,2020,Shigellosis,comparison,0.919,0.943,1,1,0
+06067,2021,2020,Shigellosis,comparison,0.852,0.881,1,1,0
+06069,2021,2020,Shigellosis,comparison,0.158,0.124,0,0,0
+06071,2021,2020,Shigellosis,comparison,0.916,0.938,1,1,0
+06073,2021,2020,Shigellosis,comparison,0.923,0.951,1,1,0
+06075,2021,2020,Shigellosis,comparison,0.535,0.509,0,0,0
+06077,2021,2020,Shigellosis,comparison,0.077,0.061,0,0,0
+06079,2021,2020,Shigellosis,comparison,0.463,0.461,0,0,0
+06081,2021,2020,Shigellosis,comparison,0.519,0.536,0,0,0
+06083,2021,2020,Shigellosis,comparison,0.629,0.625,0,0,0
+06085,2021,2020,Shigellosis,comparison,0.605,0.616,0,0,0
+06087,2021,2020,Shigellosis,comparison,0.66,0.707,0,0,0
+06089,2021,2020,Shigellosis,comparison,0.451,0.459,0,0,0
+06091,2021,2020,Shigellosis,comparison,0.127,0.127,0,0,0
+06093,2021,2020,Shigellosis,comparison,0.179,0.167,0,0,0
+06095,2021,2020,Shigellosis,comparison,0.725,0.74,0,0,0
+06097,2021,2020,Shigellosis,comparison,0.766,0.795,0,0,0
+06099,2021,2020,Shigellosis,comparison,0.321,0.324,0,0,0
+06101,2021,2020,Shigellosis,comparison,0.085,0.065,0,0,0
+06103,2021,2020,Shigellosis,comparison,0.441,0.44,0,0,0
+06105,2021,2020,Shigellosis,comparison,0.234,0.233,0,0,0
+06107,2021,2020,Shigellosis,comparison,0.138,0.114,0,0,0
+06109,2021,2020,Shigellosis,comparison,0.55,0.565,0,0,0
+06111,2021,2020,Shigellosis,comparison,0.866,0.896,1,1,0
+06113,2021,2020,Shigellosis,comparison,0.398,0.363,0,0,0
+06115,2021,2020,Shigellosis,comparison,0.235,0.225,0,0,0
+06001,2021,2020,Vibrio Infection (non-Cholera),environment,0.07,0.057,0,0,0
+06003,2021,2020,Vibrio Infection (non-Cholera),environment,0.447,0.448,0,0,0
+06005,2021,2020,Vibrio Infection (non-Cholera),environment,0.627,0.626,0,0,0
+06007,2021,2020,Vibrio Infection (non-Cholera),environment,0.355,0.353,0,0,0
+06009,2021,2020,Vibrio Infection (non-Cholera),environment,0.399,0.402,0,0,0
+06011,2021,2020,Vibrio Infection (non-Cholera),environment,0.755,0.761,0,0,0
+06013,2021,2020,Vibrio Infection (non-Cholera),environment,0.07,0.058,0,0,0
+06015,2021,2020,Vibrio Infection (non-Cholera),environment,0.36,0.361,0,0,0
+06017,2021,2020,Vibrio Infection (non-Cholera),environment,0.727,0.727,0,0,0
+06019,2021,2020,Vibrio Infection (non-Cholera),environment,0.73,0.739,0,0,0
+06021,2021,2020,Vibrio Infection (non-Cholera),environment,0.023,0.022,0,0,0
+06023,2021,2020,Vibrio Infection (non-Cholera),environment,0.681,0.687,0,0,0
+06025,2021,2020,Vibrio Infection (non-Cholera),environment,0.995,0.995,1,1,0
+06027,2021,2020,Vibrio Infection (non-Cholera),environment,0.355,0.358,0,0,0
+06029,2021,2020,Vibrio Infection (non-Cholera),environment,0.987,0.99,1,1,0
+06031,2021,2020,Vibrio Infection (non-Cholera),environment,0.215,0.216,0,0,0
+06033,2021,2020,Vibrio Infection (non-Cholera),environment,0.942,0.947,1,1,0
+06035,2021,2020,Vibrio Infection (non-Cholera),environment,0.406,0.41,0,0,0
+06037,2021,2020,Vibrio Infection (non-Cholera),environment,0.255,0.232,0,0,0
+06039,2021,2020,Vibrio Infection (non-Cholera),environment,0.594,0.605,0,0,0
+06041,2021,2020,Vibrio Infection (non-Cholera),environment,0.145,0.133,0,0,0
+06043,2021,2020,Vibrio Infection (non-Cholera),environment,0.856,0.866,1,1,0
+06045,2021,2020,Vibrio Infection (non-Cholera),environment,1,0.999,1,1,0
+06047,2021,2020,Vibrio Infection (non-Cholera),environment,0.411,0.405,0,0,0
+06049,2021,2020,Vibrio Infection (non-Cholera),environment,1,1,1,1,0
+06051,2021,2020,Vibrio Infection (non-Cholera),environment,0.319,0.319,0,0,0
+06053,2021,2020,Vibrio Infection (non-Cholera),environment,0.787,0.797,0,0,0
+06055,2021,2020,Vibrio Infection (non-Cholera),environment,0.228,0.217,0,0,0
+06057,2021,2020,Vibrio Infection (non-Cholera),environment,0.747,0.746,0,0,0
+06059,2021,2020,Vibrio Infection (non-Cholera),environment,0.296,0.29,0,0,0
+06061,2021,2020,Vibrio Infection (non-Cholera),environment,0.125,0.122,0,0,0
+06063,2021,2020,Vibrio Infection (non-Cholera),environment,0.621,0.61,0,0,0
+06065,2021,2020,Vibrio Infection (non-Cholera),environment,0.364,0.34,0,0,0
+06067,2021,2020,Vibrio Infection (non-Cholera),environment,0.088,0.077,0,0,0
+06069,2021,2020,Vibrio Infection (non-Cholera),environment,0.772,0.76,0,0,0
+06071,2021,2020,Vibrio Infection (non-Cholera),environment,0.303,0.294,0,0,0
+06073,2021,2020,Vibrio Infection (non-Cholera),environment,0.383,0.366,0,0,0
+06075,2021,2020,Vibrio Infection (non-Cholera),environment,0.02,0.015,0,0,0
+06077,2021,2020,Vibrio Infection (non-Cholera),environment,0.04,0.031,0,0,0
+06079,2021,2020,Vibrio Infection (non-Cholera),environment,0.232,0.211,0,0,0
+06081,2021,2020,Vibrio Infection (non-Cholera),environment,0.273,0.241,0,0,0
+06083,2021,2020,Vibrio Infection (non-Cholera),environment,0.854,0.876,1,1,0
+06085,2021,2020,Vibrio Infection (non-Cholera),environment,0.345,0.32,0,0,0
+06087,2021,2020,Vibrio Infection (non-Cholera),environment,0.424,0.43,0,0,0
+06089,2021,2020,Vibrio Infection (non-Cholera),environment,0.964,0.965,1,1,0
+06091,2021,2020,Vibrio Infection (non-Cholera),environment,0.453,0.45,0,0,0
+06093,2021,2020,Vibrio Infection (non-Cholera),environment,0.82,0.835,1,1,0
+06095,2021,2020,Vibrio Infection (non-Cholera),environment,0.261,0.24,0,0,0
+06097,2021,2020,Vibrio Infection (non-Cholera),environment,0.161,0.144,0,0,0
+06099,2021,2020,Vibrio Infection (non-Cholera),environment,0.203,0.184,0,0,0
+06101,2021,2020,Vibrio Infection (non-Cholera),environment,0.436,0.448,0,0,0
+06103,2021,2020,Vibrio Infection (non-Cholera),environment,0.004,0.004,0,0,0
+06105,2021,2020,Vibrio Infection (non-Cholera),environment,0.363,0.362,0,0,0
+06107,2021,2020,Vibrio Infection (non-Cholera),environment,0.862,0.857,1,1,0
+06109,2021,2020,Vibrio Infection (non-Cholera),environment,0.926,0.932,1,1,0
+06111,2021,2020,Vibrio Infection (non-Cholera),environment,0.776,0.803,0,1,0
+06113,2021,2020,Vibrio Infection (non-Cholera),environment,0.854,0.869,1,1,0
+06115,2021,2020,Vibrio Infection (non-Cholera),environment,0.117,0.112,0,0,0
+06001,2021,2020,Yersiniosis,comparison,0.447,0.432,0,0,0
+06003,2021,2020,Yersiniosis,comparison,0.112,0.107,0,0,0
+06005,2021,2020,Yersiniosis,comparison,0.515,0.505,0,0,0
+06007,2021,2020,Yersiniosis,comparison,0.266,0.242,0,0,0
+06009,2021,2020,Yersiniosis,comparison,0.231,0.21,0,0,0
+06011,2021,2020,Yersiniosis,comparison,0.506,0.502,0,0,0
+06013,2021,2020,Yersiniosis,comparison,0.989,0.989,1,1,0
+06015,2021,2020,Yersiniosis,comparison,0.546,0.539,0,0,0
+06017,2021,2020,Yersiniosis,comparison,0.872,0.896,1,1,0
+06019,2021,2020,Yersiniosis,comparison,0.331,0.286,0,0,0
+06021,2021,2020,Yersiniosis,comparison,0.7,0.688,0,0,0
+06023,2021,2020,Yersiniosis,comparison,0.563,0.577,0,0,0
+06025,2021,2020,Yersiniosis,comparison,0.956,0.968,1,1,0
+06027,2021,2020,Yersiniosis,comparison,0.579,0.568,0,0,0
+06029,2021,2020,Yersiniosis,comparison,0.91,0.947,1,1,0
+06031,2021,2020,Yersiniosis,comparison,0.761,0.784,0,0,0
+06033,2021,2020,Yersiniosis,comparison,0.779,0.82,0,1,0
+06035,2021,2020,Yersiniosis,comparison,0.824,0.826,1,1,0
+06037,2021,2020,Yersiniosis,comparison,0.855,0.884,1,1,0
+06039,2021,2020,Yersiniosis,comparison,0.344,0.321,0,0,0
+06041,2021,2020,Yersiniosis,comparison,0.709,0.77,0,0,0
+06043,2021,2020,Yersiniosis,comparison,0.562,0.558,0,0,0
+06045,2021,2020,Yersiniosis,comparison,0.975,0.986,1,1,0
+06047,2021,2020,Yersiniosis,comparison,0.266,0.248,0,0,0
+06049,2021,2020,Yersiniosis,comparison,0.605,0.613,0,0,0
+06051,2021,2020,Yersiniosis,comparison,0.895,0.913,1,1,0
+06053,2021,2020,Yersiniosis,comparison,0.989,0.994,1,1,0
+06055,2021,2020,Yersiniosis,comparison,0.48,0.459,0,0,0
+06057,2021,2020,Yersiniosis,comparison,0.772,0.785,0,0,0
+06059,2021,2020,Yersiniosis,comparison,0.613,0.656,0,0,0
+06061,2021,2020,Yersiniosis,comparison,0.8,0.82,1,1,0
+06063,2021,2020,Yersiniosis,comparison,0.671,0.678,0,0,0
+06065,2021,2020,Yersiniosis,comparison,0.675,0.706,0,0,0
+06067,2021,2020,Yersiniosis,comparison,0.915,0.94,1,1,0
+06069,2021,2020,Yersiniosis,comparison,0.92,0.925,1,1,0
+06071,2021,2020,Yersiniosis,comparison,0.305,0.306,0,0,0
+06073,2021,2020,Yersiniosis,comparison,0.353,0.391,0,0,0
+06075,2021,2020,Yersiniosis,comparison,0.659,0.644,0,0,0
+06077,2021,2020,Yersiniosis,comparison,0.189,0.156,0,0,0
+06079,2021,2020,Yersiniosis,comparison,0.551,0.531,0,0,0
+06081,2021,2020,Yersiniosis,comparison,0.741,0.765,0,0,0
+06083,2021,2020,Yersiniosis,comparison,0.715,0.755,0,0,0
+06085,2021,2020,Yersiniosis,comparison,0.84,0.91,1,1,0
+06087,2021,2020,Yersiniosis,comparison,0.872,0.891,1,1,0
+06089,2021,2020,Yersiniosis,comparison,0.85,0.876,1,1,0
+06091,2021,2020,Yersiniosis,comparison,0.104,0.106,0,0,0
+06093,2021,2020,Yersiniosis,comparison,0.411,0.413,0,0,0
+06095,2021,2020,Yersiniosis,comparison,0.946,0.963,1,1,0
+06097,2021,2020,Yersiniosis,comparison,0.439,0.419,0,0,0
+06099,2021,2020,Yersiniosis,comparison,0.185,0.173,0,0,0
+06101,2021,2020,Yersiniosis,comparison,0.81,0.82,1,1,0
+06103,2021,2020,Yersiniosis,comparison,0.738,0.754,0,0,0
+06105,2021,2020,Yersiniosis,comparison,0.556,0.539,0,0,0
+06107,2021,2020,Yersiniosis,comparison,0.912,0.94,1,1,0
+06109,2021,2020,Yersiniosis,comparison,0.516,0.489,0,0,0
+06111,2021,2020,Yersiniosis,comparison,0.414,0.44,0,0,0
+06113,2021,2020,Yersiniosis,comparison,0.772,0.807,0,1,0
+06115,2021,2020,Yersiniosis,comparison,0.633,0.666,0,0,0

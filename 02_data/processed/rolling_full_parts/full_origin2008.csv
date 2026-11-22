@@ -1,0 +1,929 @@
+fips,year,forecast_origin,disease,group,p_rising_local,p_rising_local_previous,above_local,above_local_previous,upcross_local_0.80
+06001,2009,2008,Campylobacteriosis,comparison,0.418,0.342,0,0,0
+06003,2009,2008,Campylobacteriosis,comparison,0.575,0.595,0,0,0
+06005,2009,2008,Campylobacteriosis,comparison,0.265,0.225,0,0,0
+06007,2009,2008,Campylobacteriosis,comparison,0.147,0.064,0,0,0
+06009,2009,2008,Campylobacteriosis,comparison,0.768,0.776,0,0,0
+06011,2009,2008,Campylobacteriosis,comparison,0.256,0.235,0,0,0
+06013,2009,2008,Campylobacteriosis,comparison,0.96,0.835,1,1,0
+06015,2009,2008,Campylobacteriosis,comparison,0.599,0.633,0,0,0
+06017,2009,2008,Campylobacteriosis,comparison,0.266,0.163,0,0,0
+06019,2009,2008,Campylobacteriosis,comparison,0.915,0.952,1,1,0
+06021,2009,2008,Campylobacteriosis,comparison,0.078,0.057,0,0,0
+06023,2009,2008,Campylobacteriosis,comparison,0.107,0.128,0,0,0
+06025,2009,2008,Campylobacteriosis,comparison,0.219,0.177,0,0,0
+06027,2009,2008,Campylobacteriosis,comparison,0.114,0.098,0,0,0
+06029,2009,2008,Campylobacteriosis,comparison,0.964,0.976,1,1,0
+06031,2009,2008,Campylobacteriosis,comparison,0.578,0.426,0,0,0
+06033,2009,2008,Campylobacteriosis,comparison,0.63,0.678,0,0,0
+06035,2009,2008,Campylobacteriosis,comparison,0.144,0.124,0,0,0
+06037,2009,2008,Campylobacteriosis,comparison,0.937,0.988,1,1,0
+06039,2009,2008,Campylobacteriosis,comparison,0.544,0.702,0,0,0
+06041,2009,2008,Campylobacteriosis,comparison,0.294,0.337,0,0,0
+06043,2009,2008,Campylobacteriosis,comparison,0.499,0.482,0,0,0
+06045,2009,2008,Campylobacteriosis,comparison,0.808,0.865,1,1,0
+06047,2009,2008,Campylobacteriosis,comparison,0.739,0.737,0,0,0
+06049,2009,2008,Campylobacteriosis,comparison,0.258,0.264,0,0,0
+06051,2009,2008,Campylobacteriosis,comparison,0.072,0.047,0,0,0
+06053,2009,2008,Campylobacteriosis,comparison,0.568,0.749,0,0,0
+06055,2009,2008,Campylobacteriosis,comparison,0.811,0.744,1,0,1
+06057,2009,2008,Campylobacteriosis,comparison,0.954,0.965,1,1,0
+06059,2009,2008,Campylobacteriosis,comparison,0.249,0.481,0,0,0
+06061,2009,2008,Campylobacteriosis,comparison,0.495,0.484,0,0,0
+06063,2009,2008,Campylobacteriosis,comparison,0.111,0.072,0,0,0
+06065,2009,2008,Campylobacteriosis,comparison,0.734,0.966,0,1,0
+06067,2009,2008,Campylobacteriosis,comparison,0.511,0.226,0,0,0
+06069,2009,2008,Campylobacteriosis,comparison,0.443,0.551,0,0,0
+06071,2009,2008,Campylobacteriosis,comparison,0.874,0.975,1,1,0
+06073,2009,2008,Campylobacteriosis,comparison,0.463,0.37,0,0,0
+06075,2009,2008,Campylobacteriosis,comparison,0.362,0.614,0,0,0
+06077,2009,2008,Campylobacteriosis,comparison,0.187,0.12,0,0,0
+06079,2009,2008,Campylobacteriosis,comparison,0.993,0.977,1,1,0
+06081,2009,2008,Campylobacteriosis,comparison,0.828,0.81,1,1,0
+06083,2009,2008,Campylobacteriosis,comparison,0.848,0.872,1,1,0
+06085,2009,2008,Campylobacteriosis,comparison,0.495,0.356,0,0,0
+06087,2009,2008,Campylobacteriosis,comparison,0.345,0.3,0,0,0
+06089,2009,2008,Campylobacteriosis,comparison,0.866,0.929,1,1,0
+06091,2009,2008,Campylobacteriosis,comparison,0.239,0.23,0,0,0
+06093,2009,2008,Campylobacteriosis,comparison,0.801,0.788,1,0,1
+06095,2009,2008,Campylobacteriosis,comparison,0.357,0.475,0,0,0
+06097,2009,2008,Campylobacteriosis,comparison,0.855,0.831,1,1,0
+06099,2009,2008,Campylobacteriosis,comparison,0.552,0.743,0,0,0
+06101,2009,2008,Campylobacteriosis,comparison,0.628,0.613,0,0,0
+06103,2009,2008,Campylobacteriosis,comparison,0.915,0.964,1,1,0
+06105,2009,2008,Campylobacteriosis,comparison,0.4,0.389,0,0,0
+06107,2009,2008,Campylobacteriosis,comparison,0.595,0.723,0,0,0
+06109,2009,2008,Campylobacteriosis,comparison,0.262,0.252,0,0,0
+06111,2009,2008,Campylobacteriosis,comparison,0.903,0.969,1,1,0
+06113,2009,2008,Campylobacteriosis,comparison,0.097,0.057,0,0,0
+06115,2009,2008,Campylobacteriosis,comparison,0.648,0.717,0,0,0
+06001,2009,2008,Chlamydia,review_sti,0.509,0.702,0,0,0
+06003,2009,2008,Chlamydia,review_sti,0.316,0.296,0,0,0
+06005,2009,2008,Chlamydia,review_sti,0.967,0.998,1,1,0
+06007,2009,2008,Chlamydia,review_sti,0.375,0.076,0,0,0
+06009,2009,2008,Chlamydia,review_sti,0.681,0.631,0,0,0
+06011,2009,2008,Chlamydia,review_sti,0.051,0.017,0,0,0
+06013,2009,2008,Chlamydia,review_sti,0.376,0.725,0,0,0
+06015,2009,2008,Chlamydia,review_sti,0.95,0.963,1,1,0
+06017,2009,2008,Chlamydia,review_sti,0.323,0.198,0,0,0
+06019,2009,2008,Chlamydia,review_sti,0.421,0.389,0,0,0
+06021,2009,2008,Chlamydia,review_sti,0.068,0.082,0,0,0
+06023,2009,2008,Chlamydia,review_sti,0.392,0.504,0,0,0
+06025,2009,2008,Chlamydia,review_sti,0.459,0.766,0,0,0
+06027,2009,2008,Chlamydia,review_sti,0.576,0.723,0,0,0
+06029,2009,2008,Chlamydia,review_sti,0.778,0.957,0,1,0
+06031,2009,2008,Chlamydia,review_sti,0.203,0.192,0,0,0
+06033,2009,2008,Chlamydia,review_sti,0.782,0.474,0,0,0
+06035,2009,2008,Chlamydia,review_sti,0.253,0.232,0,0,0
+06037,2009,2008,Chlamydia,review_sti,0.705,0.72,0,0,0
+06039,2009,2008,Chlamydia,review_sti,0.055,0.053,0,0,0
+06041,2009,2008,Chlamydia,review_sti,0.264,0.135,0,0,0
+06043,2009,2008,Chlamydia,review_sti,0.508,0.437,0,0,0
+06045,2009,2008,Chlamydia,review_sti,0.604,0.764,0,0,0
+06047,2009,2008,Chlamydia,review_sti,0.049,0.006,0,0,0
+06049,2009,2008,Chlamydia,review_sti,0.338,0.362,0,0,0
+06051,2009,2008,Chlamydia,review_sti,0.992,0.999,1,1,0
+06053,2009,2008,Chlamydia,review_sti,0.46,0.351,0,0,0
+06055,2009,2008,Chlamydia,review_sti,0.215,0.274,0,0,0
+06057,2009,2008,Chlamydia,review_sti,0.287,0.352,0,0,0
+06059,2009,2008,Chlamydia,review_sti,0.474,0.531,0,0,0
+06061,2009,2008,Chlamydia,review_sti,0.36,0.438,0,0,0
+06063,2009,2008,Chlamydia,review_sti,0.998,1,1,1,0
+06065,2009,2008,Chlamydia,review_sti,0.662,0.761,0,0,0
+06067,2009,2008,Chlamydia,review_sti,0.343,0.157,0,0,0
+06069,2009,2008,Chlamydia,review_sti,0.518,0.543,0,0,0
+06071,2009,2008,Chlamydia,review_sti,0.148,0.194,0,0,0
+06073,2009,2008,Chlamydia,review_sti,0.836,0.928,1,1,0
+06075,2009,2008,Chlamydia,review_sti,0.588,0.428,0,0,0
+06077,2009,2008,Chlamydia,review_sti,0.567,0.694,0,0,0
+06079,2009,2008,Chlamydia,review_sti,0.632,0.688,0,0,0
+06081,2009,2008,Chlamydia,review_sti,0.455,0.761,0,0,0
+06083,2009,2008,Chlamydia,review_sti,0.716,0.661,0,0,0
+06085,2009,2008,Chlamydia,review_sti,0.181,0.086,0,0,0
+06087,2009,2008,Chlamydia,review_sti,0.453,0.495,0,0,0
+06089,2009,2008,Chlamydia,review_sti,0.382,0.06,0,0,0
+06091,2009,2008,Chlamydia,review_sti,0.827,0.853,1,1,0
+06093,2009,2008,Chlamydia,review_sti,0.038,0.007,0,0,0
+06095,2009,2008,Chlamydia,review_sti,0.711,0.891,0,1,0
+06097,2009,2008,Chlamydia,review_sti,0.941,0.946,1,1,0
+06099,2009,2008,Chlamydia,review_sti,0.081,0.089,0,0,0
+06101,2009,2008,Chlamydia,review_sti,0.28,0.207,0,0,0
+06103,2009,2008,Chlamydia,review_sti,0.536,0.183,0,0,0
+06105,2009,2008,Chlamydia,review_sti,0.263,0.255,0,0,0
+06107,2009,2008,Chlamydia,review_sti,0.066,0.042,0,0,0
+06109,2009,2008,Chlamydia,review_sti,0.406,0.183,0,0,0
+06111,2009,2008,Chlamydia,review_sti,0.993,1,1,1,0
+06113,2009,2008,Chlamydia,review_sti,0.556,0.501,0,0,0
+06115,2009,2008,Chlamydia,review_sti,0.342,0.233,0,0,0
+06001,2009,2008,Coccidioidomycosis,environment,0.557,0.707,0,0,0
+06003,2009,2008,Coccidioidomycosis,environment,0.454,0.451,0,0,0
+06005,2009,2008,Coccidioidomycosis,environment,0.865,0.909,1,1,0
+06007,2009,2008,Coccidioidomycosis,environment,0.645,0.659,0,0,0
+06009,2009,2008,Coccidioidomycosis,environment,0.192,0.186,0,0,0
+06011,2009,2008,Coccidioidomycosis,environment,0.199,0.201,0,0,0
+06013,2009,2008,Coccidioidomycosis,environment,0.261,0.227,0,0,0
+06015,2009,2008,Coccidioidomycosis,environment,0.426,0.424,0,0,0
+06017,2009,2008,Coccidioidomycosis,environment,0.315,0.303,0,0,0
+06019,2009,2008,Coccidioidomycosis,environment,0.819,0.842,1,1,0
+06021,2009,2008,Coccidioidomycosis,environment,0.065,0.063,0,0,0
+06023,2009,2008,Coccidioidomycosis,environment,0.532,0.523,0,0,0
+06025,2009,2008,Coccidioidomycosis,environment,0.966,0.98,1,1,0
+06027,2009,2008,Coccidioidomycosis,environment,0.469,0.467,0,0,0
+06029,2009,2008,Coccidioidomycosis,environment,0.051,0.03,0,0,0
+06031,2009,2008,Coccidioidomycosis,environment,0.867,0.927,1,1,0
+06033,2009,2008,Coccidioidomycosis,environment,0.701,0.692,0,0,0
+06035,2009,2008,Coccidioidomycosis,environment,0.035,0.032,0,0,0
+06037,2009,2008,Coccidioidomycosis,environment,0.698,0.808,0,1,0
+06039,2009,2008,Coccidioidomycosis,environment,0.548,0.47,0,0,0
+06041,2009,2008,Coccidioidomycosis,environment,0.513,0.505,0,0,0
+06043,2009,2008,Coccidioidomycosis,environment,0.393,0.405,0,0,0
+06045,2009,2008,Coccidioidomycosis,environment,0.291,0.266,0,0,0
+06047,2009,2008,Coccidioidomycosis,environment,0.638,0.587,0,0,0
+06049,2009,2008,Coccidioidomycosis,environment,0.461,0.463,0,0,0
+06051,2009,2008,Coccidioidomycosis,environment,0.359,0.351,0,0,0
+06053,2009,2008,Coccidioidomycosis,environment,0.832,0.857,1,1,0
+06055,2009,2008,Coccidioidomycosis,environment,0.666,0.684,0,0,0
+06057,2009,2008,Coccidioidomycosis,environment,0.973,0.976,1,1,0
+06059,2009,2008,Coccidioidomycosis,environment,0.933,0.946,1,1,0
+06061,2009,2008,Coccidioidomycosis,environment,0.521,0.521,0,0,0
+06063,2009,2008,Coccidioidomycosis,environment,0.583,0.584,0,0,0
+06065,2009,2008,Coccidioidomycosis,environment,0.832,0.815,1,1,0
+06067,2009,2008,Coccidioidomycosis,environment,0.06,0.049,0,0,0
+06069,2009,2008,Coccidioidomycosis,environment,0.19,0.157,0,0,0
+06071,2009,2008,Coccidioidomycosis,environment,0.732,0.693,0,0,0
+06073,2009,2008,Coccidioidomycosis,environment,0.964,0.981,1,1,0
+06075,2009,2008,Coccidioidomycosis,environment,0.096,0.069,0,0,0
+06077,2009,2008,Coccidioidomycosis,environment,0.497,0.545,0,0,0
+06079,2009,2008,Coccidioidomycosis,environment,0.34,0.27,0,0,0
+06081,2009,2008,Coccidioidomycosis,environment,0.56,0.593,0,0,0
+06083,2009,2008,Coccidioidomycosis,environment,0.474,0.415,0,0,0
+06085,2009,2008,Coccidioidomycosis,environment,0.582,0.71,0,0,0
+06087,2009,2008,Coccidioidomycosis,environment,0.851,0.869,1,1,0
+06089,2009,2008,Coccidioidomycosis,environment,0.357,0.328,0,0,0
+06091,2009,2008,Coccidioidomycosis,environment,0.477,0.484,0,0,0
+06093,2009,2008,Coccidioidomycosis,environment,0.879,0.87,1,1,0
+06095,2009,2008,Coccidioidomycosis,environment,0.762,0.87,0,1,0
+06097,2009,2008,Coccidioidomycosis,environment,0.241,0.215,0,0,0
+06099,2009,2008,Coccidioidomycosis,environment,0.535,0.519,0,0,0
+06101,2009,2008,Coccidioidomycosis,environment,0.122,0.089,0,0,0
+06103,2009,2008,Coccidioidomycosis,environment,0.023,0.025,0,0,0
+06105,2009,2008,Coccidioidomycosis,environment,0.963,0.965,1,1,0
+06107,2009,2008,Coccidioidomycosis,environment,0.851,0.872,1,1,0
+06109,2009,2008,Coccidioidomycosis,environment,0.508,0.474,0,0,0
+06111,2009,2008,Coccidioidomycosis,environment,0.64,0.674,0,0,0
+06113,2009,2008,Coccidioidomycosis,environment,0.637,0.599,0,0,0
+06115,2009,2008,Coccidioidomycosis,environment,0.79,0.811,0,1,0
+06001,2009,2008,Cryptosporidiosis,comparison,0.967,0.97,1,1,0
+06003,2009,2008,Cryptosporidiosis,comparison,0.045,0.044,0,0,0
+06005,2009,2008,Cryptosporidiosis,comparison,0.825,0.832,1,1,0
+06007,2009,2008,Cryptosporidiosis,comparison,0.166,0.164,0,0,0
+06009,2009,2008,Cryptosporidiosis,comparison,0.66,0.658,0,0,0
+06011,2009,2008,Cryptosporidiosis,comparison,0.662,0.674,0,0,0
+06013,2009,2008,Cryptosporidiosis,comparison,0.882,0.904,1,1,0
+06015,2009,2008,Cryptosporidiosis,comparison,1,1,1,1,0
+06017,2009,2008,Cryptosporidiosis,comparison,0.994,0.995,1,1,0
+06019,2009,2008,Cryptosporidiosis,comparison,0.913,0.919,1,1,0
+06021,2009,2008,Cryptosporidiosis,comparison,0.108,0.095,0,0,0
+06023,2009,2008,Cryptosporidiosis,comparison,0.998,0.998,1,1,0
+06025,2009,2008,Cryptosporidiosis,comparison,0.742,0.754,0,0,0
+06027,2009,2008,Cryptosporidiosis,comparison,0.881,0.896,1,1,0
+06029,2009,2008,Cryptosporidiosis,comparison,0.917,0.941,1,1,0
+06031,2009,2008,Cryptosporidiosis,comparison,0.752,0.754,0,0,0
+06033,2009,2008,Cryptosporidiosis,comparison,0.977,0.974,1,1,0
+06035,2009,2008,Cryptosporidiosis,comparison,0.007,0.006,0,0,0
+06037,2009,2008,Cryptosporidiosis,comparison,0.914,0.915,1,1,0
+06039,2009,2008,Cryptosporidiosis,comparison,0.919,0.943,1,1,0
+06041,2009,2008,Cryptosporidiosis,comparison,0.997,1,1,1,0
+06043,2009,2008,Cryptosporidiosis,comparison,0.464,0.473,0,0,0
+06045,2009,2008,Cryptosporidiosis,comparison,0.73,0.75,0,0,0
+06047,2009,2008,Cryptosporidiosis,comparison,0.948,0.965,1,1,0
+06049,2009,2008,Cryptosporidiosis,comparison,0.251,0.247,0,0,0
+06051,2009,2008,Cryptosporidiosis,comparison,0.994,0.995,1,1,0
+06053,2009,2008,Cryptosporidiosis,comparison,0.908,0.928,1,1,0
+06055,2009,2008,Cryptosporidiosis,comparison,0.887,0.894,1,1,0
+06057,2009,2008,Cryptosporidiosis,comparison,0.986,0.984,1,1,0
+06059,2009,2008,Cryptosporidiosis,comparison,0.936,0.942,1,1,0
+06061,2009,2008,Cryptosporidiosis,comparison,0.94,0.954,1,1,0
+06063,2009,2008,Cryptosporidiosis,comparison,0.966,0.968,1,1,0
+06065,2009,2008,Cryptosporidiosis,comparison,0.869,0.886,1,1,0
+06067,2009,2008,Cryptosporidiosis,comparison,0.938,0.939,1,1,0
+06069,2009,2008,Cryptosporidiosis,comparison,0.907,0.916,1,1,0
+06071,2009,2008,Cryptosporidiosis,comparison,0.929,0.93,1,1,0
+06073,2009,2008,Cryptosporidiosis,comparison,0.898,0.911,1,1,0
+06075,2009,2008,Cryptosporidiosis,comparison,0.911,0.91,1,1,0
+06077,2009,2008,Cryptosporidiosis,comparison,0.925,0.939,1,1,0
+06079,2009,2008,Cryptosporidiosis,comparison,0.917,0.918,1,1,0
+06081,2009,2008,Cryptosporidiosis,comparison,0.997,0.999,1,1,0
+06083,2009,2008,Cryptosporidiosis,comparison,0.996,0.987,1,1,0
+06085,2009,2008,Cryptosporidiosis,comparison,0.968,0.968,1,1,0
+06087,2009,2008,Cryptosporidiosis,comparison,0.992,0.995,1,1,0
+06089,2009,2008,Cryptosporidiosis,comparison,0.93,0.933,1,1,0
+06091,2009,2008,Cryptosporidiosis,comparison,0.043,0.041,0,0,0
+06093,2009,2008,Cryptosporidiosis,comparison,0.998,1,1,1,0
+06095,2009,2008,Cryptosporidiosis,comparison,0.878,0.893,1,1,0
+06097,2009,2008,Cryptosporidiosis,comparison,0.97,0.976,1,1,0
+06099,2009,2008,Cryptosporidiosis,comparison,0.985,0.988,1,1,0
+06101,2009,2008,Cryptosporidiosis,comparison,0.622,0.626,0,0,0
+06103,2009,2008,Cryptosporidiosis,comparison,0.929,0.94,1,1,0
+06105,2009,2008,Cryptosporidiosis,comparison,0.7,0.706,0,0,0
+06107,2009,2008,Cryptosporidiosis,comparison,0.953,0.95,1,1,0
+06109,2009,2008,Cryptosporidiosis,comparison,0.168,0.157,0,0,0
+06111,2009,2008,Cryptosporidiosis,comparison,0.95,0.951,1,1,0
+06113,2009,2008,Cryptosporidiosis,comparison,0.973,0.99,1,1,0
+06115,2009,2008,Cryptosporidiosis,comparison,0.708,0.699,0,0,0
+06001,2009,2008,Early Syphilis,ambiguous,0.449,0.462,0,0,0
+06003,2009,2008,Early Syphilis,ambiguous,0.448,0.452,0,0,0
+06005,2009,2008,Early Syphilis,ambiguous,0.551,0.572,0,0,0
+06007,2009,2008,Early Syphilis,ambiguous,0.885,0.897,1,1,0
+06009,2009,2008,Early Syphilis,ambiguous,0.8,0.824,1,1,0
+06011,2009,2008,Early Syphilis,ambiguous,0.411,0.403,0,0,0
+06013,2009,2008,Early Syphilis,ambiguous,0.667,0.653,0,0,0
+06015,2009,2008,Early Syphilis,ambiguous,0.407,0.395,0,0,0
+06017,2009,2008,Early Syphilis,ambiguous,0.721,0.738,0,0,0
+06019,2009,2008,Early Syphilis,ambiguous,0.845,0.889,1,1,0
+06021,2009,2008,Early Syphilis,ambiguous,0.414,0.396,0,0,0
+06023,2009,2008,Early Syphilis,ambiguous,0.674,0.719,0,0,0
+06025,2009,2008,Early Syphilis,ambiguous,0.621,0.783,0,0,0
+06027,2009,2008,Early Syphilis,ambiguous,0.348,0.34,0,0,0
+06029,2009,2008,Early Syphilis,ambiguous,0.147,0.053,0,0,0
+06031,2009,2008,Early Syphilis,ambiguous,0.153,0.152,0,0,0
+06033,2009,2008,Early Syphilis,ambiguous,0.139,0.101,0,0,0
+06035,2009,2008,Early Syphilis,ambiguous,0.96,0.992,1,1,0
+06037,2009,2008,Early Syphilis,ambiguous,0.367,0.171,0,0,0
+06039,2009,2008,Early Syphilis,ambiguous,0.169,0.134,0,0,0
+06041,2009,2008,Early Syphilis,ambiguous,0.229,0.197,0,0,0
+06043,2009,2008,Early Syphilis,ambiguous,0.493,0.488,0,0,0
+06045,2009,2008,Early Syphilis,ambiguous,0.231,0.211,0,0,0
+06047,2009,2008,Early Syphilis,ambiguous,0.428,0.433,0,0,0
+06049,2009,2008,Early Syphilis,ambiguous,0.459,0.44,0,0,0
+06051,2009,2008,Early Syphilis,ambiguous,0.397,0.39,0,0,0
+06053,2009,2008,Early Syphilis,ambiguous,0.124,0.082,0,0,0
+06055,2009,2008,Early Syphilis,ambiguous,0.76,0.739,0,0,0
+06057,2009,2008,Early Syphilis,ambiguous,0.535,0.487,0,0,0
+06059,2009,2008,Early Syphilis,ambiguous,0.156,0.107,0,0,0
+06061,2009,2008,Early Syphilis,ambiguous,0.943,0.95,1,1,0
+06063,2009,2008,Early Syphilis,ambiguous,0.414,0.411,0,0,0
+06065,2009,2008,Early Syphilis,ambiguous,0.309,0.297,0,0,0
+06067,2009,2008,Early Syphilis,ambiguous,0.664,0.941,0,1,0
+06069,2009,2008,Early Syphilis,ambiguous,0.476,0.514,0,0,0
+06071,2009,2008,Early Syphilis,ambiguous,0.71,0.76,0,0,0
+06073,2009,2008,Early Syphilis,ambiguous,0.142,0.177,0,0,0
+06075,2009,2008,Early Syphilis,ambiguous,0.54,0.421,0,0,0
+06077,2009,2008,Early Syphilis,ambiguous,0.892,0.846,1,1,0
+06079,2009,2008,Early Syphilis,ambiguous,0.364,0.766,0,0,0
+06081,2009,2008,Early Syphilis,ambiguous,0.121,0.103,0,0,0
+06083,2009,2008,Early Syphilis,ambiguous,0.736,0.932,0,1,0
+06085,2009,2008,Early Syphilis,ambiguous,0.451,0.159,0,0,0
+06087,2009,2008,Early Syphilis,ambiguous,0.533,0.306,0,0,0
+06089,2009,2008,Early Syphilis,ambiguous,0.76,0.782,0,0,0
+06091,2009,2008,Early Syphilis,ambiguous,0.705,0.714,0,0,0
+06093,2009,2008,Early Syphilis,ambiguous,0.858,0.869,1,1,0
+06095,2009,2008,Early Syphilis,ambiguous,0.893,0.817,1,1,0
+06097,2009,2008,Early Syphilis,ambiguous,0.099,0.039,0,0,0
+06099,2009,2008,Early Syphilis,ambiguous,0.805,0.639,1,0,1
+06101,2009,2008,Early Syphilis,ambiguous,0.497,0.512,0,0,0
+06103,2009,2008,Early Syphilis,ambiguous,0.692,0.702,0,0,0
+06105,2009,2008,Early Syphilis,ambiguous,0.409,0.419,0,0,0
+06107,2009,2008,Early Syphilis,ambiguous,0.489,0.888,0,1,0
+06109,2009,2008,Early Syphilis,ambiguous,0.344,0.322,0,0,0
+06111,2009,2008,Early Syphilis,ambiguous,0.474,0.411,0,0,0
+06113,2009,2008,Early Syphilis,ambiguous,0.642,0.644,0,0,0
+06115,2009,2008,Early Syphilis,ambiguous,0.461,0.424,0,0,0
+06001,2009,2008,Giardiasis,comparison,0.816,0.851,1,1,0
+06003,2009,2008,Giardiasis,comparison,0.558,0.581,0,0,0
+06005,2009,2008,Giardiasis,comparison,0.606,0.689,0,0,0
+06007,2009,2008,Giardiasis,comparison,0.163,0.076,0,0,0
+06009,2009,2008,Giardiasis,comparison,0.397,0.318,0,0,0
+06011,2009,2008,Giardiasis,comparison,0.679,0.695,0,0,0
+06013,2009,2008,Giardiasis,comparison,0.802,0.844,1,1,0
+06015,2009,2008,Giardiasis,comparison,0.992,0.999,1,1,0
+06017,2009,2008,Giardiasis,comparison,0.843,0.903,1,1,0
+06019,2009,2008,Giardiasis,comparison,0.671,0.648,0,0,0
+06021,2009,2008,Giardiasis,comparison,0.224,0.218,0,0,0
+06023,2009,2008,Giardiasis,comparison,0.82,0.762,1,0,1
+06025,2009,2008,Giardiasis,comparison,0.152,0.145,0,0,0
+06027,2009,2008,Giardiasis,comparison,0.269,0.273,0,0,0
+06029,2009,2008,Giardiasis,comparison,0.385,0.448,0,0,0
+06031,2009,2008,Giardiasis,comparison,0.41,0.373,0,0,0
+06033,2009,2008,Giardiasis,comparison,0.117,0.101,0,0,0
+06035,2009,2008,Giardiasis,comparison,0.212,0.193,0,0,0
+06037,2009,2008,Giardiasis,comparison,0.829,0.917,1,1,0
+06039,2009,2008,Giardiasis,comparison,0.187,0.145,0,0,0
+06041,2009,2008,Giardiasis,comparison,0.49,0.5,0,0,0
+06043,2009,2008,Giardiasis,comparison,0.449,0.491,0,0,0
+06045,2009,2008,Giardiasis,comparison,0.917,0.942,1,1,0
+06047,2009,2008,Giardiasis,comparison,0.003,0,0,0,0
+06049,2009,2008,Giardiasis,comparison,0.393,0.394,0,0,0
+06051,2009,2008,Giardiasis,comparison,0.392,0.442,0,0,0
+06053,2009,2008,Giardiasis,comparison,0.093,0.057,0,0,0
+06055,2009,2008,Giardiasis,comparison,0.349,0.341,0,0,0
+06057,2009,2008,Giardiasis,comparison,0.601,0.62,0,0,0
+06059,2009,2008,Giardiasis,comparison,0.754,0.93,0,1,0
+06061,2009,2008,Giardiasis,comparison,0.751,0.702,0,0,0
+06063,2009,2008,Giardiasis,comparison,0.552,0.483,0,0,0
+06065,2009,2008,Giardiasis,comparison,0.669,0.846,0,1,0
+06067,2009,2008,Giardiasis,comparison,0.381,0.176,0,0,0
+06069,2009,2008,Giardiasis,comparison,0.362,0.389,0,0,0
+06071,2009,2008,Giardiasis,comparison,0.649,0.764,0,0,0
+06073,2009,2008,Giardiasis,comparison,0.956,0.997,1,1,0
+06075,2009,2008,Giardiasis,comparison,0.752,0.778,0,0,0
+06077,2009,2008,Giardiasis,comparison,0.636,0.584,0,0,0
+06079,2009,2008,Giardiasis,comparison,0.523,0.457,0,0,0
+06081,2009,2008,Giardiasis,comparison,0.532,0.698,0,0,0
+06083,2009,2008,Giardiasis,comparison,0.754,0.842,0,1,0
+06085,2009,2008,Giardiasis,comparison,0.539,0.696,0,0,0
+06087,2009,2008,Giardiasis,comparison,0.238,0.163,0,0,0
+06089,2009,2008,Giardiasis,comparison,0.684,0.631,0,0,0
+06091,2009,2008,Giardiasis,comparison,0.052,0.037,0,0,0
+06093,2009,2008,Giardiasis,comparison,0.898,0.91,1,1,0
+06095,2009,2008,Giardiasis,comparison,0.641,0.749,0,0,0
+06097,2009,2008,Giardiasis,comparison,0.668,0.555,0,0,0
+06099,2009,2008,Giardiasis,comparison,0.405,0.474,0,0,0
+06101,2009,2008,Giardiasis,comparison,0.318,0.241,0,0,0
+06103,2009,2008,Giardiasis,comparison,0.473,0.438,0,0,0
+06105,2009,2008,Giardiasis,comparison,0.877,0.896,1,1,0
+06107,2009,2008,Giardiasis,comparison,0.712,0.849,0,1,0
+06109,2009,2008,Giardiasis,comparison,0.169,0.12,0,0,0
+06111,2009,2008,Giardiasis,comparison,0.785,0.844,0,1,0
+06113,2009,2008,Giardiasis,comparison,0.791,0.747,0,0,0
+06115,2009,2008,Giardiasis,comparison,0.268,0.219,0,0,0
+06001,2009,2008,Gonorrhea,review_sti,0.603,0.829,0,1,0
+06003,2009,2008,Gonorrhea,review_sti,0.471,0.464,0,0,0
+06005,2009,2008,Gonorrhea,review_sti,0.722,0.716,0,0,0
+06007,2009,2008,Gonorrhea,review_sti,0.025,0.023,0,0,0
+06009,2009,2008,Gonorrhea,review_sti,0.173,0.078,0,0,0
+06011,2009,2008,Gonorrhea,review_sti,0.448,0.366,0,0,0
+06013,2009,2008,Gonorrhea,review_sti,0.513,0.856,0,1,0
+06015,2009,2008,Gonorrhea,review_sti,0.734,0.734,0,0,0
+06017,2009,2008,Gonorrhea,review_sti,0.71,0.702,0,0,0
+06019,2009,2008,Gonorrhea,review_sti,0.568,0.146,0,0,0
+06021,2009,2008,Gonorrhea,review_sti,0.357,0.367,0,0,0
+06023,2009,2008,Gonorrhea,review_sti,0.226,0.34,0,0,0
+06025,2009,2008,Gonorrhea,review_sti,0.236,0.615,0,0,0
+06027,2009,2008,Gonorrhea,review_sti,0.71,0.659,0,0,0
+06029,2009,2008,Gonorrhea,review_sti,0.615,0.628,0,0,0
+06031,2009,2008,Gonorrhea,review_sti,0.026,0.107,0,0,0
+06033,2009,2008,Gonorrhea,review_sti,1,0.999,1,1,0
+06035,2009,2008,Gonorrhea,review_sti,0.085,0.042,0,0,0
+06037,2009,2008,Gonorrhea,review_sti,0.906,0.94,1,1,0
+06039,2009,2008,Gonorrhea,review_sti,0.121,0.039,0,0,0
+06041,2009,2008,Gonorrhea,review_sti,0.886,0.936,1,1,0
+06043,2009,2008,Gonorrhea,review_sti,0.113,0.098,0,0,0
+06045,2009,2008,Gonorrhea,review_sti,0.492,0.476,0,0,0
+06047,2009,2008,Gonorrhea,review_sti,0.066,0.002,0,0,0
+06049,2009,2008,Gonorrhea,review_sti,0.444,0.564,0,0,0
+06051,2009,2008,Gonorrhea,review_sti,0.4,0.434,0,0,0
+06053,2009,2008,Gonorrhea,review_sti,0.343,0.479,0,0,0
+06055,2009,2008,Gonorrhea,review_sti,0.352,0.447,0,0,0
+06057,2009,2008,Gonorrhea,review_sti,0.517,0.58,0,0,0
+06059,2009,2008,Gonorrhea,review_sti,0.664,0.867,0,1,0
+06061,2009,2008,Gonorrhea,review_sti,0.947,0.902,1,1,0
+06063,2009,2008,Gonorrhea,review_sti,0.407,0.421,0,0,0
+06065,2009,2008,Gonorrhea,review_sti,0.428,0.651,0,0,0
+06067,2009,2008,Gonorrhea,review_sti,0.881,0.857,1,1,0
+06069,2009,2008,Gonorrhea,review_sti,0.027,0.009,0,0,0
+06071,2009,2008,Gonorrhea,review_sti,0.339,0.316,0,0,0
+06073,2009,2008,Gonorrhea,review_sti,0.677,0.805,0,1,0
+06075,2009,2008,Gonorrhea,review_sti,0.785,0.938,0,1,0
+06077,2009,2008,Gonorrhea,review_sti,0.36,0.663,0,0,0
+06079,2009,2008,Gonorrhea,review_sti,0.784,0.806,0,1,0
+06081,2009,2008,Gonorrhea,review_sti,0.629,0.871,0,1,0
+06083,2009,2008,Gonorrhea,review_sti,0.564,0.866,0,1,0
+06085,2009,2008,Gonorrhea,review_sti,0.342,0.444,0,0,0
+06087,2009,2008,Gonorrhea,review_sti,0.582,0.629,0,0,0
+06089,2009,2008,Gonorrhea,review_sti,1,1,1,1,0
+06091,2009,2008,Gonorrhea,review_sti,0.807,0.815,1,1,0
+06093,2009,2008,Gonorrhea,review_sti,0.953,0.865,1,1,0
+06095,2009,2008,Gonorrhea,review_sti,0.921,0.96,1,1,0
+06097,2009,2008,Gonorrhea,review_sti,0.897,0.632,1,0,1
+06099,2009,2008,Gonorrhea,review_sti,0.003,0.006,0,0,0
+06101,2009,2008,Gonorrhea,review_sti,0.325,0.068,0,0,0
+06103,2009,2008,Gonorrhea,review_sti,0.713,0.477,0,0,0
+06105,2009,2008,Gonorrhea,review_sti,0.447,0.412,0,0,0
+06107,2009,2008,Gonorrhea,review_sti,0.001,0,0,0,0
+06109,2009,2008,Gonorrhea,review_sti,0.238,0.297,0,0,0
+06111,2009,2008,Gonorrhea,review_sti,0.822,0.918,1,1,0
+06113,2009,2008,Gonorrhea,review_sti,0.63,0.855,0,1,0
+06115,2009,2008,Gonorrhea,review_sti,0.161,0.04,0,0,0
+06001,2009,2008,Legionellosis,environment,0.615,0.635,0,0,0
+06003,2009,2008,Legionellosis,environment,0.513,0.515,0,0,0
+06005,2009,2008,Legionellosis,environment,0.455,0.456,0,0,0
+06007,2009,2008,Legionellosis,environment,0.16,0.137,0,0,0
+06009,2009,2008,Legionellosis,environment,0.986,0.985,1,1,0
+06011,2009,2008,Legionellosis,environment,0.473,0.467,0,0,0
+06013,2009,2008,Legionellosis,environment,0.928,0.959,1,1,0
+06015,2009,2008,Legionellosis,environment,0.473,0.476,0,0,0
+06017,2009,2008,Legionellosis,environment,0.505,0.493,0,0,0
+06019,2009,2008,Legionellosis,environment,0.965,0.977,1,1,0
+06021,2009,2008,Legionellosis,environment,0.463,0.447,0,0,0
+06023,2009,2008,Legionellosis,environment,0.489,0.487,0,0,0
+06025,2009,2008,Legionellosis,environment,0.158,0.155,0,0,0
+06027,2009,2008,Legionellosis,environment,0.497,0.49,0,0,0
+06029,2009,2008,Legionellosis,environment,0.765,0.77,0,0,0
+06031,2009,2008,Legionellosis,environment,0.429,0.417,0,0,0
+06033,2009,2008,Legionellosis,environment,0.801,0.807,1,1,0
+06035,2009,2008,Legionellosis,environment,0.455,0.449,0,0,0
+06037,2009,2008,Legionellosis,environment,0.936,0.954,1,1,0
+06039,2009,2008,Legionellosis,environment,0.147,0.144,0,0,0
+06041,2009,2008,Legionellosis,environment,0.455,0.46,0,0,0
+06043,2009,2008,Legionellosis,environment,0.441,0.439,0,0,0
+06045,2009,2008,Legionellosis,environment,0.287,0.272,0,0,0
+06047,2009,2008,Legionellosis,environment,0.394,0.385,0,0,0
+06049,2009,2008,Legionellosis,environment,0.001,0.001,0,0,0
+06051,2009,2008,Legionellosis,environment,0.475,0.47,0,0,0
+06053,2009,2008,Legionellosis,environment,0.777,0.796,0,0,0
+06055,2009,2008,Legionellosis,environment,0.497,0.507,0,0,0
+06057,2009,2008,Legionellosis,environment,0.438,0.421,0,0,0
+06059,2009,2008,Legionellosis,environment,0.826,0.808,1,1,0
+06061,2009,2008,Legionellosis,environment,0.414,0.384,0,0,0
+06063,2009,2008,Legionellosis,environment,0.479,0.481,0,0,0
+06065,2009,2008,Legionellosis,environment,0.39,0.39,0,0,0
+06067,2009,2008,Legionellosis,environment,0.618,0.658,0,0,0
+06069,2009,2008,Legionellosis,environment,0.981,0.987,1,1,0
+06071,2009,2008,Legionellosis,environment,0.65,0.676,0,0,0
+06073,2009,2008,Legionellosis,environment,0.797,0.857,0,1,0
+06075,2009,2008,Legionellosis,environment,0.765,0.776,0,0,0
+06077,2009,2008,Legionellosis,environment,0.668,0.67,0,0,0
+06079,2009,2008,Legionellosis,environment,0.802,0.81,1,1,0
+06081,2009,2008,Legionellosis,environment,0.289,0.273,0,0,0
+06083,2009,2008,Legionellosis,environment,0.427,0.448,0,0,0
+06085,2009,2008,Legionellosis,environment,0.417,0.473,0,0,0
+06087,2009,2008,Legionellosis,environment,0.783,0.796,0,0,0
+06089,2009,2008,Legionellosis,environment,0.986,0.987,1,1,0
+06091,2009,2008,Legionellosis,environment,0.499,0.494,0,0,0
+06093,2009,2008,Legionellosis,environment,0.064,0.059,0,0,0
+06095,2009,2008,Legionellosis,environment,0.838,0.848,1,1,0
+06097,2009,2008,Legionellosis,environment,0.414,0.425,0,0,0
+06099,2009,2008,Legionellosis,environment,0.811,0.829,1,1,0
+06101,2009,2008,Legionellosis,environment,0.436,0.432,0,0,0
+06103,2009,2008,Legionellosis,environment,0.097,0.084,0,0,0
+06105,2009,2008,Legionellosis,environment,0.471,0.467,0,0,0
+06107,2009,2008,Legionellosis,environment,0.928,0.931,1,1,0
+06109,2009,2008,Legionellosis,environment,0.457,0.462,0,0,0
+06111,2009,2008,Legionellosis,environment,0.522,0.494,0,0,0
+06113,2009,2008,Legionellosis,environment,0.685,0.682,0,0,0
+06115,2009,2008,Legionellosis,environment,0.416,0.424,0,0,0
+06001,2009,2008,Listeriosis,comparison,0.805,0.835,1,1,0
+06003,2009,2008,Listeriosis,comparison,0.5,0.5,0,0,0
+06005,2009,2008,Listeriosis,comparison,0.531,0.529,0,0,0
+06007,2009,2008,Listeriosis,comparison,0.503,0.502,0,0,0
+06009,2009,2008,Listeriosis,comparison,0.526,0.501,0,0,0
+06011,2009,2008,Listeriosis,comparison,0.523,0.522,0,0,0
+06013,2009,2008,Listeriosis,comparison,0.559,0.565,0,0,0
+06015,2009,2008,Listeriosis,comparison,0.334,0.33,0,0,0
+06017,2009,2008,Listeriosis,comparison,0.281,0.277,0,0,0
+06019,2009,2008,Listeriosis,comparison,0.311,0.313,0,0,0
+06021,2009,2008,Listeriosis,comparison,0.514,0.502,0,0,0
+06023,2009,2008,Listeriosis,comparison,0.815,0.831,1,1,0
+06025,2009,2008,Listeriosis,comparison,0.794,0.838,0,1,0
+06027,2009,2008,Listeriosis,comparison,0.498,0.514,0,0,0
+06029,2009,2008,Listeriosis,comparison,0.373,0.387,0,0,0
+06031,2009,2008,Listeriosis,comparison,0.46,0.475,0,0,0
+06033,2009,2008,Listeriosis,comparison,0.869,0.871,1,1,0
+06035,2009,2008,Listeriosis,comparison,0.512,0.508,0,0,0
+06037,2009,2008,Listeriosis,comparison,0.445,0.415,0,0,0
+06039,2009,2008,Listeriosis,comparison,0.661,0.67,0,0,0
+06041,2009,2008,Listeriosis,comparison,0.463,0.473,0,0,0
+06043,2009,2008,Listeriosis,comparison,0.497,0.509,0,0,0
+06045,2009,2008,Listeriosis,comparison,0.61,0.603,0,0,0
+06047,2009,2008,Listeriosis,comparison,0.291,0.277,0,0,0
+06049,2009,2008,Listeriosis,comparison,0.494,0.483,0,0,0
+06051,2009,2008,Listeriosis,comparison,0.479,0.491,0,0,0
+06053,2009,2008,Listeriosis,comparison,0.696,0.717,0,0,0
+06055,2009,2008,Listeriosis,comparison,0.02,0.016,0,0,0
+06057,2009,2008,Listeriosis,comparison,0.503,0.511,0,0,0
+06059,2009,2008,Listeriosis,comparison,0.663,0.619,0,0,0
+06061,2009,2008,Listeriosis,comparison,0.711,0.723,0,0,0
+06063,2009,2008,Listeriosis,comparison,0.501,0.503,0,0,0
+06065,2009,2008,Listeriosis,comparison,0.425,0.376,0,0,0
+06067,2009,2008,Listeriosis,comparison,0.315,0.271,0,0,0
+06069,2009,2008,Listeriosis,comparison,0.525,0.511,0,0,0
+06071,2009,2008,Listeriosis,comparison,0.358,0.351,0,0,0
+06073,2009,2008,Listeriosis,comparison,0.442,0.443,0,0,0
+06075,2009,2008,Listeriosis,comparison,0.592,0.578,0,0,0
+06077,2009,2008,Listeriosis,comparison,0.528,0.549,0,0,0
+06079,2009,2008,Listeriosis,comparison,0.148,0.129,0,0,0
+06081,2009,2008,Listeriosis,comparison,0.744,0.777,0,0,0
+06083,2009,2008,Listeriosis,comparison,0.338,0.317,0,0,0
+06085,2009,2008,Listeriosis,comparison,0.507,0.453,0,0,0
+06087,2009,2008,Listeriosis,comparison,0.405,0.399,0,0,0
+06089,2009,2008,Listeriosis,comparison,0.779,0.782,0,0,0
+06091,2009,2008,Listeriosis,comparison,0.495,0.491,0,0,0
+06093,2009,2008,Listeriosis,comparison,0.507,0.497,0,0,0
+06095,2009,2008,Listeriosis,comparison,0.444,0.43,0,0,0
+06097,2009,2008,Listeriosis,comparison,0.37,0.363,0,0,0
+06099,2009,2008,Listeriosis,comparison,0.637,0.667,0,0,0
+06101,2009,2008,Listeriosis,comparison,0.499,0.486,0,0,0
+06103,2009,2008,Listeriosis,comparison,0.492,0.489,0,0,0
+06105,2009,2008,Listeriosis,comparison,0.484,0.482,0,0,0
+06107,2009,2008,Listeriosis,comparison,0.179,0.179,0,0,0
+06109,2009,2008,Listeriosis,comparison,0.505,0.508,0,0,0
+06111,2009,2008,Listeriosis,comparison,0.595,0.622,0,0,0
+06113,2009,2008,Listeriosis,comparison,0.316,0.324,0,0,0
+06115,2009,2008,Listeriosis,comparison,0.597,0.602,0,0,0
+06001,2009,2008,Lyme Disease,environment,0.102,0.123,0,0,0
+06003,2009,2008,Lyme Disease,environment,0.945,0.947,1,1,0
+06005,2009,2008,Lyme Disease,environment,0.646,0.671,0,0,0
+06007,2009,2008,Lyme Disease,environment,0.282,0.238,0,0,0
+06009,2009,2008,Lyme Disease,environment,0.26,0.267,0,0,0
+06011,2009,2008,Lyme Disease,environment,0.859,0.855,1,1,0
+06013,2009,2008,Lyme Disease,environment,0.055,0.039,0,0,0
+06015,2009,2008,Lyme Disease,environment,0.292,0.238,0,0,0
+06017,2009,2008,Lyme Disease,environment,0.164,0.167,0,0,0
+06019,2009,2008,Lyme Disease,environment,0.414,0.39,0,0,0
+06021,2009,2008,Lyme Disease,environment,0.225,0.226,0,0,0
+06023,2009,2008,Lyme Disease,environment,0.061,0.046,0,0,0
+06025,2009,2008,Lyme Disease,environment,0.659,0.671,0,0,0
+06027,2009,2008,Lyme Disease,environment,0.035,0.028,0,0,0
+06029,2009,2008,Lyme Disease,environment,0.171,0.165,0,0,0
+06031,2009,2008,Lyme Disease,environment,0.611,0.637,0,0,0
+06033,2009,2008,Lyme Disease,environment,0.074,0.06,0,0,0
+06035,2009,2008,Lyme Disease,environment,0.037,0.031,0,0,0
+06037,2009,2008,Lyme Disease,environment,0.072,0.08,0,0,0
+06039,2009,2008,Lyme Disease,environment,0.216,0.221,0,0,0
+06041,2009,2008,Lyme Disease,environment,0.074,0.076,0,0,0
+06043,2009,2008,Lyme Disease,environment,0.025,0.021,0,0,0
+06045,2009,2008,Lyme Disease,environment,0.185,0.189,0,0,0
+06047,2009,2008,Lyme Disease,environment,0.066,0.059,0,0,0
+06049,2009,2008,Lyme Disease,environment,0.722,0.732,0,0,0
+06051,2009,2008,Lyme Disease,environment,0.008,0.006,0,0,0
+06053,2009,2008,Lyme Disease,environment,0.056,0.034,0,0,0
+06055,2009,2008,Lyme Disease,environment,0.208,0.186,0,0,0
+06057,2009,2008,Lyme Disease,environment,0.074,0.055,0,0,0
+06059,2009,2008,Lyme Disease,environment,0.083,0.075,0,0,0
+06061,2009,2008,Lyme Disease,environment,0.054,0.047,0,0,0
+06063,2009,2008,Lyme Disease,environment,0.27,0.259,0,0,0
+06065,2009,2008,Lyme Disease,environment,0.202,0.168,0,0,0
+06067,2009,2008,Lyme Disease,environment,0.038,0.019,0,0,0
+06069,2009,2008,Lyme Disease,environment,0.302,0.277,0,0,0
+06071,2009,2008,Lyme Disease,environment,0.466,0.445,0,0,0
+06073,2009,2008,Lyme Disease,environment,0.176,0.136,0,0,0
+06075,2009,2008,Lyme Disease,environment,0.028,0.032,0,0,0
+06077,2009,2008,Lyme Disease,environment,0.391,0.399,0,0,0
+06079,2009,2008,Lyme Disease,environment,0.361,0.363,0,0,0
+06081,2009,2008,Lyme Disease,environment,0.305,0.217,0,0,0
+06083,2009,2008,Lyme Disease,environment,0.38,0.316,0,0,0
+06085,2009,2008,Lyme Disease,environment,0.04,0.038,0,0,0
+06087,2009,2008,Lyme Disease,environment,0.188,0.145,0,0,0
+06089,2009,2008,Lyme Disease,environment,0.034,0.027,0,0,0
+06091,2009,2008,Lyme Disease,environment,0.773,0.786,0,0,0
+06093,2009,2008,Lyme Disease,environment,0.01,0.008,0,0,0
+06095,2009,2008,Lyme Disease,environment,0.06,0.045,0,0,0
+06097,2009,2008,Lyme Disease,environment,0.163,0.138,0,0,0
+06099,2009,2008,Lyme Disease,environment,0.165,0.149,0,0,0
+06101,2009,2008,Lyme Disease,environment,0.036,0.03,0,0,0
+06103,2009,2008,Lyme Disease,environment,0.256,0.217,0,0,0
+06105,2009,2008,Lyme Disease,environment,0.036,0.032,0,0,0
+06107,2009,2008,Lyme Disease,environment,0.211,0.191,0,0,0
+06109,2009,2008,Lyme Disease,environment,0.021,0.017,0,0,0
+06111,2009,2008,Lyme Disease,environment,0.114,0.113,0,0,0
+06113,2009,2008,Lyme Disease,environment,0.043,0.041,0,0,0
+06115,2009,2008,Lyme Disease,environment,0.728,0.727,0,0,0
+06001,2009,2008,Malaria,review_travel,0.414,0.429,0,0,0
+06003,2009,2008,Malaria,review_travel,0.486,0.487,0,0,0
+06005,2009,2008,Malaria,review_travel,0.494,0.498,0,0,0
+06007,2009,2008,Malaria,review_travel,0.426,0.424,0,0,0
+06009,2009,2008,Malaria,review_travel,0.504,0.499,0,0,0
+06011,2009,2008,Malaria,review_travel,0.492,0.492,0,0,0
+06013,2009,2008,Malaria,review_travel,0.821,0.833,1,1,0
+06015,2009,2008,Malaria,review_travel,0.5,0.49,0,0,0
+06017,2009,2008,Malaria,review_travel,0.6,0.605,0,0,0
+06019,2009,2008,Malaria,review_travel,0.791,0.796,0,0,0
+06021,2009,2008,Malaria,review_travel,0.359,0.362,0,0,0
+06023,2009,2008,Malaria,review_travel,0.309,0.311,0,0,0
+06025,2009,2008,Malaria,review_travel,0.419,0.419,0,0,0
+06027,2009,2008,Malaria,review_travel,0.501,0.506,0,0,0
+06029,2009,2008,Malaria,review_travel,0.558,0.569,0,0,0
+06031,2009,2008,Malaria,review_travel,0.52,0.513,0,0,0
+06033,2009,2008,Malaria,review_travel,0.491,0.484,0,0,0
+06035,2009,2008,Malaria,review_travel,0.49,0.494,0,0,0
+06037,2009,2008,Malaria,review_travel,0.177,0.147,0,0,0
+06039,2009,2008,Malaria,review_travel,0.495,0.484,0,0,0
+06041,2009,2008,Malaria,review_travel,0.299,0.279,0,0,0
+06043,2009,2008,Malaria,review_travel,0.523,0.517,0,0,0
+06045,2009,2008,Malaria,review_travel,0.506,0.498,0,0,0
+06047,2009,2008,Malaria,review_travel,0.296,0.298,0,0,0
+06049,2009,2008,Malaria,review_travel,0.526,0.52,0,0,0
+06051,2009,2008,Malaria,review_travel,0.498,0.496,0,0,0
+06053,2009,2008,Malaria,review_travel,0.883,0.891,1,1,0
+06055,2009,2008,Malaria,review_travel,0.444,0.436,0,0,0
+06057,2009,2008,Malaria,review_travel,0.338,0.338,0,0,0
+06059,2009,2008,Malaria,review_travel,0.143,0.121,0,0,0
+06061,2009,2008,Malaria,review_travel,0.609,0.583,0,0,0
+06063,2009,2008,Malaria,review_travel,0.53,0.523,0,0,0
+06065,2009,2008,Malaria,review_travel,0.297,0.257,0,0,0
+06067,2009,2008,Malaria,review_travel,0.191,0.16,0,0,0
+06069,2009,2008,Malaria,review_travel,0.529,0.525,0,0,0
+06071,2009,2008,Malaria,review_travel,0.089,0.075,0,0,0
+06073,2009,2008,Malaria,review_travel,0.804,0.79,1,0,1
+06075,2009,2008,Malaria,review_travel,0.193,0.155,0,0,0
+06077,2009,2008,Malaria,review_travel,0.684,0.695,0,0,0
+06079,2009,2008,Malaria,review_travel,0.889,0.907,1,1,0
+06081,2009,2008,Malaria,review_travel,0.355,0.344,0,0,0
+06083,2009,2008,Malaria,review_travel,0.093,0.085,0,0,0
+06085,2009,2008,Malaria,review_travel,0.493,0.489,0,0,0
+06087,2009,2008,Malaria,review_travel,0.963,0.963,1,1,0
+06089,2009,2008,Malaria,review_travel,0.031,0.026,0,0,0
+06091,2009,2008,Malaria,review_travel,0.524,0.526,0,0,0
+06093,2009,2008,Malaria,review_travel,0.875,0.873,1,1,0
+06095,2009,2008,Malaria,review_travel,0.664,0.683,0,0,0
+06097,2009,2008,Malaria,review_travel,0.518,0.494,0,0,0
+06099,2009,2008,Malaria,review_travel,0.693,0.689,0,0,0
+06101,2009,2008,Malaria,review_travel,0.991,0.992,1,1,0
+06103,2009,2008,Malaria,review_travel,0.217,0.203,0,0,0
+06105,2009,2008,Malaria,review_travel,0.472,0.474,0,0,0
+06107,2009,2008,Malaria,review_travel,0.363,0.363,0,0,0
+06109,2009,2008,Malaria,review_travel,0.16,0.159,0,0,0
+06111,2009,2008,Malaria,review_travel,0.24,0.243,0,0,0
+06113,2009,2008,Malaria,review_travel,0.156,0.14,0,0,0
+06115,2009,2008,Malaria,review_travel,0.843,0.846,1,1,0
+06001,2009,2008,Salmonellosis,comparison,0.744,0.685,0,0,0
+06003,2009,2008,Salmonellosis,comparison,0.48,0.481,0,0,0
+06005,2009,2008,Salmonellosis,comparison,0.726,0.758,0,0,0
+06007,2009,2008,Salmonellosis,comparison,0.341,0.32,0,0,0
+06009,2009,2008,Salmonellosis,comparison,0.719,0.723,0,0,0
+06011,2009,2008,Salmonellosis,comparison,0.357,0.328,0,0,0
+06013,2009,2008,Salmonellosis,comparison,0.681,0.725,0,0,0
+06015,2009,2008,Salmonellosis,comparison,0.899,0.928,1,1,0
+06017,2009,2008,Salmonellosis,comparison,0.994,0.998,1,1,0
+06019,2009,2008,Salmonellosis,comparison,0.869,0.897,1,1,0
+06021,2009,2008,Salmonellosis,comparison,0.142,0.122,0,0,0
+06023,2009,2008,Salmonellosis,comparison,0.679,0.757,0,0,0
+06025,2009,2008,Salmonellosis,comparison,0.611,0.611,0,0,0
+06027,2009,2008,Salmonellosis,comparison,0.399,0.407,0,0,0
+06029,2009,2008,Salmonellosis,comparison,0.339,0.335,0,0,0
+06031,2009,2008,Salmonellosis,comparison,0.413,0.393,0,0,0
+06033,2009,2008,Salmonellosis,comparison,0.259,0.212,0,0,0
+06035,2009,2008,Salmonellosis,comparison,0.367,0.382,0,0,0
+06037,2009,2008,Salmonellosis,comparison,0.686,0.856,0,1,0
+06039,2009,2008,Salmonellosis,comparison,0.838,0.865,1,1,0
+06041,2009,2008,Salmonellosis,comparison,0.953,0.981,1,1,0
+06043,2009,2008,Salmonellosis,comparison,0.324,0.304,0,0,0
+06045,2009,2008,Salmonellosis,comparison,0.314,0.28,0,0,0
+06047,2009,2008,Salmonellosis,comparison,0.232,0.192,0,0,0
+06049,2009,2008,Salmonellosis,comparison,0.705,0.716,0,0,0
+06051,2009,2008,Salmonellosis,comparison,0.309,0.294,0,0,0
+06053,2009,2008,Salmonellosis,comparison,0.023,0.013,0,0,0
+06055,2009,2008,Salmonellosis,comparison,0.129,0.078,0,0,0
+06057,2009,2008,Salmonellosis,comparison,0.707,0.722,0,0,0
+06059,2009,2008,Salmonellosis,comparison,0.575,0.492,0,0,0
+06061,2009,2008,Salmonellosis,comparison,0.239,0.187,0,0,0
+06063,2009,2008,Salmonellosis,comparison,0.396,0.399,0,0,0
+06065,2009,2008,Salmonellosis,comparison,0.575,0.661,0,0,0
+06067,2009,2008,Salmonellosis,comparison,0.358,0.272,0,0,0
+06069,2009,2008,Salmonellosis,comparison,0.824,0.865,1,1,0
+06071,2009,2008,Salmonellosis,comparison,0.462,0.498,0,0,0
+06073,2009,2008,Salmonellosis,comparison,0.391,0.387,0,0,0
+06075,2009,2008,Salmonellosis,comparison,0.626,0.567,0,0,0
+06077,2009,2008,Salmonellosis,comparison,0.682,0.688,0,0,0
+06079,2009,2008,Salmonellosis,comparison,0.225,0.248,0,0,0
+06081,2009,2008,Salmonellosis,comparison,0.179,0.153,0,0,0
+06083,2009,2008,Salmonellosis,comparison,0.16,0.14,0,0,0
+06085,2009,2008,Salmonellosis,comparison,0.375,0.355,0,0,0
+06087,2009,2008,Salmonellosis,comparison,0.998,1,1,1,0
+06089,2009,2008,Salmonellosis,comparison,0.668,0.685,0,0,0
+06091,2009,2008,Salmonellosis,comparison,0.126,0.125,0,0,0
+06093,2009,2008,Salmonellosis,comparison,0.888,0.892,1,1,0
+06095,2009,2008,Salmonellosis,comparison,0.269,0.265,0,0,0
+06097,2009,2008,Salmonellosis,comparison,0.614,0.566,0,0,0
+06099,2009,2008,Salmonellosis,comparison,0.279,0.252,0,0,0
+06101,2009,2008,Salmonellosis,comparison,0.548,0.57,0,0,0
+06103,2009,2008,Salmonellosis,comparison,0.974,0.977,1,1,0
+06105,2009,2008,Salmonellosis,comparison,0.242,0.242,0,0,0
+06107,2009,2008,Salmonellosis,comparison,0.939,0.96,1,1,0
+06109,2009,2008,Salmonellosis,comparison,0.055,0.051,0,0,0
+06111,2009,2008,Salmonellosis,comparison,0.625,0.657,0,0,0
+06113,2009,2008,Salmonellosis,comparison,0.396,0.407,0,0,0
+06115,2009,2008,Salmonellosis,comparison,0.352,0.319,0,0,0
+06001,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.313,0.303,0,0,0
+06003,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.74,0.739,0,0,0
+06005,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.285,0.271,0,0,0
+06007,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.393,0.39,0,0,0
+06009,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.052,0.036,0,0,0
+06011,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.764,0.763,0,0,0
+06013,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.265,0.239,0,0,0
+06015,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.146,0.147,0,0,0
+06017,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.241,0.238,0,0,0
+06019,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.39,0.403,0,0,0
+06021,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.791,0.802,0,1,0
+06023,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.522,0.487,0,0,0
+06025,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.12,0.108,0,0,0
+06027,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.09,0.079,0,0,0
+06029,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.614,0.613,0,0,0
+06031,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.541,0.547,0,0,0
+06033,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.481,0.48,0,0,0
+06035,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.342,0.33,0,0,0
+06037,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.356,0.346,0,0,0
+06039,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.333,0.338,0,0,0
+06041,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.111,0.103,0,0,0
+06043,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.097,0.09,0,0,0
+06045,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.606,0.61,0,0,0
+06047,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.384,0.389,0,0,0
+06049,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.733,0.729,0,0,0
+06051,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.091,0.082,0,0,0
+06053,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.853,0.857,1,1,0
+06055,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.398,0.404,0,0,0
+06057,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.16,0.144,0,0,0
+06059,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.328,0.325,0,0,0
+06061,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.358,0.332,0,0,0
+06063,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.438,0.441,0,0,0
+06065,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.496,0.502,0,0,0
+06067,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.175,0.169,0,0,0
+06069,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.14,0.123,0,0,0
+06071,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.062,0.042,0,0,0
+06073,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.109,0.078,0,0,0
+06075,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.079,0.059,0,0,0
+06077,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.12,0.105,0,0,0
+06079,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.463,0.454,0,0,0
+06081,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.228,0.221,0,0,0
+06083,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.124,0.1,0,0,0
+06085,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.141,0.141,0,0,0
+06087,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.148,0.137,0,0,0
+06089,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.189,0.173,0,0,0
+06091,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.913,0.911,1,1,0
+06093,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.94,0.951,1,1,0
+06095,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.323,0.304,0,0,0
+06097,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.141,0.112,0,0,0
+06099,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.366,0.365,0,0,0
+06101,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.356,0.356,0,0,0
+06103,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.588,0.586,0,0,0
+06105,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.366,0.366,0,0,0
+06107,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.367,0.378,0,0,0
+06109,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.031,0.026,0,0,0
+06111,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.274,0.263,0,0,0
+06113,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.052,0.05,0,0,0
+06115,2009,2008,Shiga toxin-producing E. coli (STEC) without HUS,comparison,0.381,0.381,0,0,0
+06001,2009,2008,Shigellosis,comparison,0.479,0.527,0,0,0
+06003,2009,2008,Shigellosis,comparison,0.564,0.563,0,0,0
+06005,2009,2008,Shigellosis,comparison,0.627,0.627,0,0,0
+06007,2009,2008,Shigellosis,comparison,0.177,0.136,0,0,0
+06009,2009,2008,Shigellosis,comparison,0.619,0.607,0,0,0
+06011,2009,2008,Shigellosis,comparison,0.54,0.548,0,0,0
+06013,2009,2008,Shigellosis,comparison,0.556,0.48,0,0,0
+06015,2009,2008,Shigellosis,comparison,0.803,0.808,1,1,0
+06017,2009,2008,Shigellosis,comparison,0.378,0.363,0,0,0
+06019,2009,2008,Shigellosis,comparison,0.953,0.998,1,1,0
+06021,2009,2008,Shigellosis,comparison,0.051,0.04,0,0,0
+06023,2009,2008,Shigellosis,comparison,0.711,0.776,0,0,0
+06025,2009,2008,Shigellosis,comparison,0.741,0.76,0,0,0
+06027,2009,2008,Shigellosis,comparison,0.77,0.78,0,0,0
+06029,2009,2008,Shigellosis,comparison,0.929,0.963,1,1,0
+06031,2009,2008,Shigellosis,comparison,0.751,0.802,0,1,0
+06033,2009,2008,Shigellosis,comparison,0.582,0.578,0,0,0
+06035,2009,2008,Shigellosis,comparison,0.59,0.597,0,0,0
+06037,2009,2008,Shigellosis,comparison,0.427,0.465,0,0,0
+06039,2009,2008,Shigellosis,comparison,0.139,0.094,0,0,0
+06041,2009,2008,Shigellosis,comparison,0.663,0.706,0,0,0
+06043,2009,2008,Shigellosis,comparison,0.595,0.595,0,0,0
+06045,2009,2008,Shigellosis,comparison,0.422,0.366,0,0,0
+06047,2009,2008,Shigellosis,comparison,0.771,0.739,0,0,0
+06049,2009,2008,Shigellosis,comparison,0.549,0.557,0,0,0
+06051,2009,2008,Shigellosis,comparison,0.277,0.257,0,0,0
+06053,2009,2008,Shigellosis,comparison,0.564,0.528,0,0,0
+06055,2009,2008,Shigellosis,comparison,0.15,0.139,0,0,0
+06057,2009,2008,Shigellosis,comparison,0.268,0.259,0,0,0
+06059,2009,2008,Shigellosis,comparison,0.788,0.777,0,0,0
+06061,2009,2008,Shigellosis,comparison,0.313,0.236,0,0,0
+06063,2009,2008,Shigellosis,comparison,0.301,0.275,0,0,0
+06065,2009,2008,Shigellosis,comparison,0.657,0.623,0,0,0
+06067,2009,2008,Shigellosis,comparison,0.549,0.558,0,0,0
+06069,2009,2008,Shigellosis,comparison,0.43,0.45,0,0,0
+06071,2009,2008,Shigellosis,comparison,0.537,0.55,0,0,0
+06073,2009,2008,Shigellosis,comparison,0.601,0.598,0,0,0
+06075,2009,2008,Shigellosis,comparison,0.881,0.83,1,1,0
+06077,2009,2008,Shigellosis,comparison,0.759,0.837,0,1,0
+06079,2009,2008,Shigellosis,comparison,0.657,0.758,0,0,0
+06081,2009,2008,Shigellosis,comparison,0.479,0.408,0,0,0
+06083,2009,2008,Shigellosis,comparison,0.776,0.776,0,0,0
+06085,2009,2008,Shigellosis,comparison,0.717,0.752,0,0,0
+06087,2009,2008,Shigellosis,comparison,0.148,0.118,0,0,0
+06089,2009,2008,Shigellosis,comparison,0.374,0.388,0,0,0
+06091,2009,2008,Shigellosis,comparison,0.169,0.168,0,0,0
+06093,2009,2008,Shigellosis,comparison,0.361,0.343,0,0,0
+06095,2009,2008,Shigellosis,comparison,0.484,0.464,0,0,0
+06097,2009,2008,Shigellosis,comparison,0.29,0.252,0,0,0
+06099,2009,2008,Shigellosis,comparison,0.772,0.824,0,1,0
+06101,2009,2008,Shigellosis,comparison,0.296,0.288,0,0,0
+06103,2009,2008,Shigellosis,comparison,0.195,0.184,0,0,0
+06105,2009,2008,Shigellosis,comparison,0.282,0.285,0,0,0
+06107,2009,2008,Shigellosis,comparison,0.641,0.776,0,0,0
+06109,2009,2008,Shigellosis,comparison,0.8,0.816,1,1,0
+06111,2009,2008,Shigellosis,comparison,0.769,0.756,0,0,0
+06113,2009,2008,Shigellosis,comparison,0.237,0.19,0,0,0
+06115,2009,2008,Shigellosis,comparison,0.242,0.222,0,0,0
+06001,2009,2008,Vibrio Infection (non-Cholera),environment,0.302,0.304,0,0,0
+06003,2009,2008,Vibrio Infection (non-Cholera),environment,0.502,0.497,0,0,0
+06005,2009,2008,Vibrio Infection (non-Cholera),environment,0.819,0.843,1,1,0
+06007,2009,2008,Vibrio Infection (non-Cholera),environment,0.198,0.17,0,0,0
+06009,2009,2008,Vibrio Infection (non-Cholera),environment,0.415,0.443,0,0,0
+06011,2009,2008,Vibrio Infection (non-Cholera),environment,0.485,0.488,0,0,0
+06013,2009,2008,Vibrio Infection (non-Cholera),environment,0.656,0.661,0,0,0
+06015,2009,2008,Vibrio Infection (non-Cholera),environment,0.484,0.48,0,0,0
+06017,2009,2008,Vibrio Infection (non-Cholera),environment,0.381,0.37,0,0,0
+06019,2009,2008,Vibrio Infection (non-Cholera),environment,0.203,0.192,0,0,0
+06021,2009,2008,Vibrio Infection (non-Cholera),environment,0.017,0.014,0,0,0
+06023,2009,2008,Vibrio Infection (non-Cholera),environment,0.866,0.883,1,1,0
+06025,2009,2008,Vibrio Infection (non-Cholera),environment,0.691,0.714,0,0,0
+06027,2009,2008,Vibrio Infection (non-Cholera),environment,0.49,0.487,0,0,0
+06029,2009,2008,Vibrio Infection (non-Cholera),environment,0.595,0.602,0,0,0
+06031,2009,2008,Vibrio Infection (non-Cholera),environment,0.488,0.475,0,0,0
+06033,2009,2008,Vibrio Infection (non-Cholera),environment,0.08,0.072,0,0,0
+06035,2009,2008,Vibrio Infection (non-Cholera),environment,0.498,0.505,0,0,0
+06037,2009,2008,Vibrio Infection (non-Cholera),environment,0.832,0.806,1,1,0
+06039,2009,2008,Vibrio Infection (non-Cholera),environment,0.573,0.57,0,0,0
+06041,2009,2008,Vibrio Infection (non-Cholera),environment,0.503,0.526,0,0,0
+06043,2009,2008,Vibrio Infection (non-Cholera),environment,0.469,0.469,0,0,0
+06045,2009,2008,Vibrio Infection (non-Cholera),environment,0.463,0.462,0,0,0
+06047,2009,2008,Vibrio Infection (non-Cholera),environment,0.267,0.262,0,0,0
+06049,2009,2008,Vibrio Infection (non-Cholera),environment,0.51,0.511,0,0,0
+06051,2009,2008,Vibrio Infection (non-Cholera),environment,0.48,0.479,0,0,0
+06053,2009,2008,Vibrio Infection (non-Cholera),environment,0.209,0.185,0,0,0
+06055,2009,2008,Vibrio Infection (non-Cholera),environment,0.969,0.978,1,1,0
+06057,2009,2008,Vibrio Infection (non-Cholera),environment,0.715,0.745,0,0,0
+06059,2009,2008,Vibrio Infection (non-Cholera),environment,0.531,0.584,0,0,0
+06061,2009,2008,Vibrio Infection (non-Cholera),environment,0.711,0.742,0,0,0
+06063,2009,2008,Vibrio Infection (non-Cholera),environment,0.458,0.457,0,0,0
+06065,2009,2008,Vibrio Infection (non-Cholera),environment,0.824,0.853,1,1,0
+06067,2009,2008,Vibrio Infection (non-Cholera),environment,0.516,0.531,0,0,0
+06069,2009,2008,Vibrio Infection (non-Cholera),environment,0.702,0.713,0,0,0
+06071,2009,2008,Vibrio Infection (non-Cholera),environment,0.506,0.5,0,0,0
+06073,2009,2008,Vibrio Infection (non-Cholera),environment,0.709,0.776,0,0,0
+06075,2009,2008,Vibrio Infection (non-Cholera),environment,0.714,0.755,0,0,0
+06077,2009,2008,Vibrio Infection (non-Cholera),environment,0.393,0.366,0,0,0
+06079,2009,2008,Vibrio Infection (non-Cholera),environment,0.915,0.937,1,1,0
+06081,2009,2008,Vibrio Infection (non-Cholera),environment,0.58,0.603,0,0,0
+06083,2009,2008,Vibrio Infection (non-Cholera),environment,0.916,0.916,1,1,0
+06085,2009,2008,Vibrio Infection (non-Cholera),environment,0.672,0.598,0,0,0
+06087,2009,2008,Vibrio Infection (non-Cholera),environment,0.576,0.601,0,0,0
+06089,2009,2008,Vibrio Infection (non-Cholera),environment,0.479,0.485,0,0,0
+06091,2009,2008,Vibrio Infection (non-Cholera),environment,0.521,0.519,0,0,0
+06093,2009,2008,Vibrio Infection (non-Cholera),environment,0.474,0.476,0,0,0
+06095,2009,2008,Vibrio Infection (non-Cholera),environment,0.892,0.913,1,1,0
+06097,2009,2008,Vibrio Infection (non-Cholera),environment,0.785,0.765,0,0,0
+06099,2009,2008,Vibrio Infection (non-Cholera),environment,0.195,0.17,0,0,0
+06101,2009,2008,Vibrio Infection (non-Cholera),environment,0.035,0.031,0,0,0
+06103,2009,2008,Vibrio Infection (non-Cholera),environment,0.009,0.004,0,0,0
+06105,2009,2008,Vibrio Infection (non-Cholera),environment,0.482,0.479,0,0,0
+06107,2009,2008,Vibrio Infection (non-Cholera),environment,0.956,0.96,1,1,0
+06109,2009,2008,Vibrio Infection (non-Cholera),environment,0.497,0.499,0,0,0
+06111,2009,2008,Vibrio Infection (non-Cholera),environment,0.824,0.791,1,0,1
+06113,2009,2008,Vibrio Infection (non-Cholera),environment,0.54,0.552,0,0,0
+06115,2009,2008,Vibrio Infection (non-Cholera),environment,0.831,0.828,1,1,0
+06001,2009,2008,Yersiniosis,comparison,0.199,0.151,0,0,0
+06003,2009,2008,Yersiniosis,comparison,0.488,0.49,0,0,0
+06005,2009,2008,Yersiniosis,comparison,0.196,0.199,0,0,0
+06007,2009,2008,Yersiniosis,comparison,0.236,0.223,0,0,0
+06009,2009,2008,Yersiniosis,comparison,0.96,0.961,1,1,0
+06011,2009,2008,Yersiniosis,comparison,0.497,0.491,0,0,0
+06013,2009,2008,Yersiniosis,comparison,0.049,0.043,0,0,0
+06015,2009,2008,Yersiniosis,comparison,0.484,0.483,0,0,0
+06017,2009,2008,Yersiniosis,comparison,0.541,0.558,0,0,0
+06019,2009,2008,Yersiniosis,comparison,0.717,0.757,0,0,0
+06021,2009,2008,Yersiniosis,comparison,0.037,0.033,0,0,0
+06023,2009,2008,Yersiniosis,comparison,0.793,0.8,0,1,0
+06025,2009,2008,Yersiniosis,comparison,0.879,0.897,1,1,0
+06027,2009,2008,Yersiniosis,comparison,0.505,0.498,0,0,0
+06029,2009,2008,Yersiniosis,comparison,0.716,0.708,0,0,0
+06031,2009,2008,Yersiniosis,comparison,0.231,0.221,0,0,0
+06033,2009,2008,Yersiniosis,comparison,0.48,0.486,0,0,0
+06035,2009,2008,Yersiniosis,comparison,0.059,0.048,0,0,0
+06037,2009,2008,Yersiniosis,comparison,0.726,0.724,0,0,0
+06039,2009,2008,Yersiniosis,comparison,0.746,0.762,0,0,0
+06041,2009,2008,Yersiniosis,comparison,0.5,0.497,0,0,0
+06043,2009,2008,Yersiniosis,comparison,0.529,0.525,0,0,0
+06045,2009,2008,Yersiniosis,comparison,0.047,0.035,0,0,0
+06047,2009,2008,Yersiniosis,comparison,0.608,0.62,0,0,0
+06049,2009,2008,Yersiniosis,comparison,0.525,0.527,0,0,0
+06051,2009,2008,Yersiniosis,comparison,0.488,0.484,0,0,0
+06053,2009,2008,Yersiniosis,comparison,0.125,0.116,0,0,0
+06055,2009,2008,Yersiniosis,comparison,0.798,0.799,0,0,0
+06057,2009,2008,Yersiniosis,comparison,0.619,0.617,0,0,0
+06059,2009,2008,Yersiniosis,comparison,0.851,0.857,1,1,0
+06061,2009,2008,Yersiniosis,comparison,0.441,0.452,0,0,0
+06063,2009,2008,Yersiniosis,comparison,0.995,0.995,1,1,0
+06065,2009,2008,Yersiniosis,comparison,0.803,0.808,1,1,0
+06067,2009,2008,Yersiniosis,comparison,0.161,0.138,0,0,0
+06069,2009,2008,Yersiniosis,comparison,0.476,0.474,0,0,0
+06071,2009,2008,Yersiniosis,comparison,0.792,0.801,0,1,0
+06073,2009,2008,Yersiniosis,comparison,0.396,0.366,0,0,0
+06075,2009,2008,Yersiniosis,comparison,0.907,0.932,1,1,0
+06077,2009,2008,Yersiniosis,comparison,0.557,0.546,0,0,0
+06079,2009,2008,Yersiniosis,comparison,0.937,0.94,1,1,0
+06081,2009,2008,Yersiniosis,comparison,0.318,0.354,0,0,0
+06083,2009,2008,Yersiniosis,comparison,0.335,0.332,0,0,0
+06085,2009,2008,Yersiniosis,comparison,0.146,0.157,0,0,0
+06087,2009,2008,Yersiniosis,comparison,0.34,0.342,0,0,0
+06089,2009,2008,Yersiniosis,comparison,0.054,0.044,0,0,0
+06091,2009,2008,Yersiniosis,comparison,0.544,0.542,0,0,0
+06093,2009,2008,Yersiniosis,comparison,0.89,0.897,1,1,0
+06095,2009,2008,Yersiniosis,comparison,0.368,0.347,0,0,0
+06097,2009,2008,Yersiniosis,comparison,0.177,0.16,0,0,0
+06099,2009,2008,Yersiniosis,comparison,0.799,0.852,0,1,0
+06101,2009,2008,Yersiniosis,comparison,0.062,0.056,0,0,0
+06103,2009,2008,Yersiniosis,comparison,0.486,0.476,0,0,0
+06105,2009,2008,Yersiniosis,comparison,0.479,0.484,0,0,0
+06107,2009,2008,Yersiniosis,comparison,0.959,0.966,1,1,0
+06109,2009,2008,Yersiniosis,comparison,0.516,0.503,0,0,0
+06111,2009,2008,Yersiniosis,comparison,0.683,0.674,0,0,0
+06113,2009,2008,Yersiniosis,comparison,0.474,0.492,0,0,0
+06115,2009,2008,Yersiniosis,comparison,0.093,0.088,0,0,0
