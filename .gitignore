@@ -1,11 +1,54 @@
-﻿02_data/raw/
-02_data/interim/geography/
-05_results_*/
-*.bak
-__pycache__/
-archive/
+﻿# Secrets and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials*.json
 
-text
-text.md
-text2.md
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+
+# R
+.Rhistory
+.RData
+.Rproj.user/
+
+# Power BI local cache
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Office temp files
 ~$*
+*.tmp
+
+# Logs and database dumps
+*.log
+!05_results/**/*.log
+*.dump
+*.bak
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Scratch files
+_to_delete_*/
+text*.md
+absract.md
+scratch/
+
+# Large or private data: remove the # if you don't want these uploaded
+# data/raw/
+# *.zip
